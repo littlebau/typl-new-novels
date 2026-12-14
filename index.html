@@ -20,6 +20,7 @@
 footer{margin-top:36px;font-size:12.5px;color:var(--muted);line-height:1.7}footer a{color:var(--accent);text-decoration:none}
 </style></head><body><div class="wrap">
 <header><h1>桃園圖書館新書-AI篩選</h1><div class="sub" id="sub">載入中…</div></header>
+<div class="pickchips" id="pickChips"></div><div id="pickBody"></div>
 <section class="criteria"><h2>篩選標準</h2><ul>
 <li><b>只留通過篩選的書</b>：桃園圖書館新進小說逐本詳細查，沒達到標準的直接刪除，不出現在這裡。</li>
 <li><b>要有證據</b>：銷量、暢銷榜、得獎、動畫／影視／網漫改編，至少一種；或是有名作品的同作者新作。</li>
@@ -29,7 +30,6 @@ footer{margin-top:36px;font-size:12.5px;color:var(--muted);line-height:1.7}foote
 <li><b>查無證據不硬推</b>：查不到銷量、改編、得獎或討論證據的，不編造，直接刪除。</li>
 <li><b>評分排序</b>：總分 100＝證據 50（名作者 15，名作者只看代表作銷量；銷量 15；榜單 10；得獎 10；改編不算）＋擴展視野 25＋口碑討論 25。分數高排前面，每本顯示分數明細。</li><li>每本附推薦原因、依據與桃園圖書館查詢連結；每週一更新新進書，逐本徹查。</li>
 </ul></section>
-<div class="pickchips" id="pickChips"></div><div id="pickBody"></div>
 <footer>資料來源：<a href="https://webpac.typl.gov.tw/newArrivals" target="_blank" rel="noopener">桃園市立圖書館新書通報</a>，每週一更新。證據來源：博客來、金石堂、誠品、Readmoo 暢銷榜，出版社與書店頁面，PTT、Threads 討論，維基百科。</footer>
 </div><script>
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
