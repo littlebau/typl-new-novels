@@ -27,7 +27,7 @@ footer{margin-top:36px;font-size:12.5px;color:var(--muted);line-height:1.7}foote
 <li><b>續集可以</b>：新進的是續集也收，喜歡再回頭借前面的集數，卡片會註明從第 1 集借起。</li>
 <li><b>偏成人的不收</b>：婚姻、職場、成人言情、沉重社會派、性描寫，證據再強也刪除。</li>
 <li><b>查無證據不硬推</b>：查不到銷量、改編、得獎或討論證據的，不編造，直接刪除。</li>
-<li>每本附推薦原因、依據與桃園圖書館查詢連結；每週一更新新進書，逐本徹查。</li>
+<li><b>評分排序</b>：總分 100＝證據 50（名作者 15，名作者只看代表作銷量；銷量 15；榜單 10；得獎 10；改編不算）＋擴展視野 25＋口碑討論 25。分數高排前面，每本顯示分數明細。</li><li>每本附推薦原因、依據與桃園圖書館查詢連結；每週一更新新進書，逐本徹查。</li>
 </ul></section>
 <div class="pickchips" id="pickChips"></div><div id="pickBody"></div>
 <footer>資料來源：<a href="https://webpac.typl.gov.tw/newArrivals" target="_blank" rel="noopener">桃園市立圖書館新書通報</a>，每週一更新。證據來源：博客來、金石堂、誠品、Readmoo 暢銷榜，出版社與書店頁面，PTT、Threads 討論，維基百科。</footer>
@@ -37,10 +37,10 @@ fetch("data.json?t="+Date.now()).then(r=>r.json()).then(DATA=>{
  const cats=DATA.picks_categories||[], total=cats.reduce((n,c)=>n+c.books.length,0);
  document.getElementById("sub").textContent=`給青少年多涉獵好書 · 通過篩選 ${total} 部 · 更新 ${DATA.updated||""}`;
  const libUrl=q=>"https://webpac.typl.gov.tw/search?searchField=FullText&searchInput="+encodeURIComponent(q);
- const card=p=>'<div class="pick"><div class="pt">'+esc(p.title)+'</div><div class="pa">'+esc(p.author||"")+'</div><span class="ptag">'+esc(p.tag||"")+'</span><p>'+esc(p.reason||"")+'</p><p class="ev">依據：'+esc(p.evidence||"")+'</p><a class="liblink" target="_blank" rel="noopener" href="'+libUrl(p.search_title||p.title)+'">桃園圖書館查這本</a><button class="copytitle" data-t="'+esc(p.search_title||p.title)+'">複製書名</button></div>';
+ const card=p=>'<div class="pick"><div class="pt"><span style="color:var(--accent)">'+(p.score??'')+' 分</span> '+esc(p.title)+'</div><div class="pa">'+esc(p.author||"")+'</div><span class="ptag">'+esc(p.tag||"")+'</span><p>'+esc(p.reason||"")+'</p><p class="ev">依據：'+esc(p.evidence||"")+'</p><a class="liblink" target="_blank" rel="noopener" href="'+libUrl(p.search_title||p.title)+'">桃園圖書館查這本</a><button class="copytitle" data-t="'+esc(p.search_title||p.title)+'">複製書名</button></div>';
  const chips=document.getElementById("pickChips"),body=document.getElementById("pickBody");
  const show=i=>{chips.querySelectorAll(".pickchip").forEach((el,j)=>el.classList.toggle("on",j===i));
-  body.innerHTML=(i<0?cats:[cats[i]]).map(c=>'<h3 class="pickcat">'+esc(c.name)+'（'+c.books.length+' 部）</h3><div class="picks">'+c.books.map(card).join("")+'</div>').join("");};
+  body.innerHTML=(i<0?[{name:'全部（依分數排序）',books:cats.flatMap(c=>c.books).slice().sort((a,b)=>(b.score||0)-(a.score||0))}]:[cats[i]]).map(c=>'<h3 class="pickcat">'+esc(c.name)+'（'+c.books.length+' 部）</h3><div class="picks">'+c.books.map(card).join("")+'</div>').join("");};
  chips.innerHTML=cats.map((c,i)=>'<button class="pickchip" data-i="'+i+'">'+esc(c.name)+' '+c.books.length+'</button>').join("")+'<button class="pickchip" data-i="-1">全部 '+total+'</button>';
  chips.addEventListener("click",e=>{const b=e.target.closest(".pickchip");if(b)show(+b.dataset.i);});
  body.addEventListener("click",async e=>{const b=e.target.closest(".copytitle");if(!b)return;try{await navigator.clipboard.writeText(b.dataset.t);b.textContent="已複製";}catch{b.textContent=b.dataset.t;}setTimeout(()=>b.textContent="複製書名",1500);});
