@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-Hant"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>桃園圖書館新書-AI篩選</title>
+<title>桃園圖書館每週新書精選-AI篩選後分類</title>
 <style>
 :root{--bg:#fff5f9;--card:#ffffff;--ink:#33263d;--muted:#8a7a99;--line:#ffd6e8;--accent:#ff5c9e;--accent2:#7c5cff;--accent-ink:#fff;--shadow:0 4px 0 #ffd6e8,0 10px 24px rgba(255,92,158,.15)}
 @media(prefers-color-scheme:dark){:root{--bg:#1d1626;--card:#2a2138;--ink:#f6eefc;--muted:#b8a6cc;--line:#4a3866;--accent:#ff7ab3;--accent2:#a58bff;--accent-ink:#2a1030;--shadow:0 4px 0 #4a3866,0 10px 24px rgba(0,0,0,.4)}}
@@ -23,6 +23,7 @@ h1::before{content:"✦ "}h1::after{content:" ✦"}
 .pick{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:16px;box-shadow:var(--shadow);transition:transform .15s}
 .pick:hover{transform:translateY(-3px) rotate(-.3deg)}
 .pt{font-size:17px;font-weight:900;line-height:1.4}
+.newbadge{display:inline-block;background:#ffb300;color:#4a2c00;border-radius:999px;padding:2px 12px;font-size:13px;font-weight:900;margin-bottom:6px;box-shadow:0 2px 8px rgba(255,179,0,.5)}
 .score{display:inline-block;background:linear-gradient(90deg,var(--accent),var(--accent2));color:#fff;border-radius:999px;padding:2px 12px;font-size:14px;font-weight:900;margin-bottom:6px}
 .pa{color:var(--muted);font-size:13px}
 .ptag{display:inline-block;background:var(--line);color:var(--ink);border-radius:999px;padding:1px 10px;font-size:12px;font-weight:700;margin:8px 0 4px}
@@ -31,7 +32,7 @@ h1::before{content:"✦ "}h1::after{content:" ✦"}
 .copytitle{margin-left:8px;background:transparent;color:var(--accent);border:2px solid var(--accent);border-radius:999px;padding:5px 12px;font-size:13px;cursor:pointer;font-weight:700}
 footer{margin-top:36px;font-size:12.5px;color:var(--muted);line-height:1.7;text-align:center}footer a{color:var(--accent);text-decoration:none}
 </style></head><body><div class="wrap">
-<header><h1>桃園圖書館新書-AI篩選</h1><div class="sub" id="sub">載入中…</div></header>
+<header><h1>桃園圖書館每週新書精選-AI篩選後分類</h1><div class="sub" id="sub">載入中…</div></header>
 <div class="pickchips" id="pickChips"></div><div id="pickBody"></div>
 <section class="criteria"><h2>篩選標準</h2><ul>
 <li><b>只留通過篩選的書</b>：桃園圖書館新進小說逐本詳細查，沒達到標準的直接刪除，不出現在這裡。</li>
@@ -47,9 +48,9 @@ footer{margin-top:36px;font-size:12.5px;color:var(--muted);line-height:1.7;text-
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 fetch("data.json?t="+Date.now()).then(r=>r.json()).then(DATA=>{
  const cats=DATA.picks_categories||[], total=cats.reduce((n,c)=>n+c.books.length,0);
- document.getElementById("sub").textContent=`給青少年多涉獵好書 · 通過篩選 ${total} 部 · 更新 ${DATA.updated||""}`;
+ document.getElementById("sub").textContent=`給青少年多涉獵好書 · 通過篩選 ${total} 部 · 本週新書有標示 · 更新 ${DATA.updated||""}`;
  const libUrl=q=>"https://webpac.typl.gov.tw/search?searchField=FullText&searchInput="+encodeURIComponent(q);
- const card=p=>'<div class="pick"><span class="score">★ '+(p.score??'')+' 分</span><div class="pt">'+esc(p.title)+'</div><div class="pa">'+esc(p.author||"")+'</div><span class="ptag">'+esc(p.tag||"")+'</span><p>'+esc(p.reason||"")+'</p><p class="ev">評分：'+esc(p.score_detail||"")+'</p><p class="ev">依據：'+esc(p.evidence||"")+'</p><a class="liblink" target="_blank" rel="noopener" href="'+libUrl(p.search_title||p.title)+'">桃園圖書館查這本</a><button class="copytitle" data-t="'+esc(p.search_title||p.title)+'">複製書名</button></div>';
+ const card=p=>'<div class="pick">'+(p.weekly_new?'<span class="newbadge">本週新書</span> ':'')+'<span class="score">★ '+(p.score??'')+' 分</span><div class="pt">'+esc(p.title)+'</div><div class="pa">'+esc(p.author||"")+'</div><span class="ptag">'+esc(p.tag||"")+'</span><p>'+esc(p.reason||"")+'</p><p class="ev">評分：'+esc(p.score_detail||"")+'</p><p class="ev">依據：'+esc(p.evidence||"")+'</p><a class="liblink" target="_blank" rel="noopener" href="'+libUrl(p.search_title||p.title)+'">桃園圖書館查這本</a><button class="copytitle" data-t="'+esc(p.search_title||p.title)+'">複製書名</button></div>';
  const chips=document.getElementById("pickChips"),body=document.getElementById("pickBody");
  const show=i=>{chips.querySelectorAll(".pickchip").forEach((el,j)=>el.classList.toggle("on",j===i));
   body.innerHTML=(i<0?[{name:'全部（依分數排序）',books:cats.flatMap(c=>c.books).slice().sort((a,b)=>(b.score||0)-(a.score||0))}]:[cats[i]]).map(c=>'<h3 class="pickcat">'+esc(c.name)+'（'+c.books.length+' 部）</h3><div class="picks">'+c.books.map(card).join("")+'</div>').join("");};
