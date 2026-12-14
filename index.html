@@ -3,36 +3,46 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>桃園圖書館每月新書精選-AI篩選後分類</title>
 <style>
-:root{--bg:#fff5f9;--card:#ffffff;--ink:#33263d;--muted:#8a7a99;--line:#ffd6e8;--accent:#ff5c9e;--accent2:#7c5cff;--accent-ink:#fff;--shadow:0 4px 0 #ffd6e8,0 10px 24px rgba(255,92,158,.15)}
-@media(prefers-color-scheme:dark){:root{--bg:#1d1626;--card:#2a2138;--ink:#f6eefc;--muted:#b8a6cc;--line:#4a3866;--accent:#ff7ab3;--accent2:#a58bff;--accent-ink:#2a1030;--shadow:0 4px 0 #4a3866,0 10px 24px rgba(0,0,0,.4)}}
-*{box-sizing:border-box}body{margin:0;color:var(--ink);font-family:-apple-system,"PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif;line-height:1.55;background:radial-gradient(circle at 15% 0%,rgba(255,182,217,.45),transparent 40%),radial-gradient(circle at 85% 10%,rgba(165,139,255,.35),transparent 40%),var(--bg);background-attachment:fixed}
-.wrap{max-width:920px;margin:0 auto;padding:28px 16px 48px}
-header{text-align:center;padding:18px 0 6px}
-h1{margin:0;font-size:30px;letter-spacing:1px;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
-h1::before{content:"✦ "}h1::after{content:" ✦"}
-.sub{color:var(--muted);font-size:14px;margin-top:6px}
-.criteria{background:var(--card);border:2px dashed var(--accent);border-radius:20px;padding:16px 18px;margin-top:24px;box-shadow:var(--shadow)}
-.criteria h2{margin:0 0 8px;font-size:17px}.criteria ul{margin:0;padding-left:20px}.criteria li{margin:5px 0;font-size:14.5px}
-.pickchips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 4px;justify-content:center}
-.pickchip{border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:7px 16px;font-size:14px;cursor:pointer;font-family:inherit;font-weight:600;transition:transform .15s}
-.pickchip:hover{transform:translateY(-2px)}
-.pickchip.on{background:linear-gradient(90deg,var(--accent),var(--accent2));color:#fff;border-color:transparent;font-weight:800;box-shadow:0 4px 12px rgba(255,92,158,.35)}
-.pickcat{font-size:19px;font-weight:900;margin:24px 0 12px}
-.pickcat::before{content:"★ ";color:var(--accent)}
-.picks{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
-.pick{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:16px;box-shadow:var(--shadow);transition:transform .15s}
-.pick:hover{transform:translateY(-3px) rotate(-.3deg)}
-.pt{font-size:17px;font-weight:900;line-height:1.4}
-.newbadge{display:inline-block;background:#ffb300;color:#4a2c00;border-radius:999px;padding:2px 12px;font-size:13px;font-weight:900;margin-bottom:6px;box-shadow:0 2px 8px rgba(255,179,0,.5)}
-.score{display:inline-block;background:linear-gradient(90deg,var(--accent),var(--accent2));color:#fff;border-radius:999px;padding:2px 12px;font-size:14px;font-weight:900;margin-bottom:6px}
-.pa{color:var(--muted);font-size:13px}
-.ptag{display:inline-block;background:var(--line);color:var(--ink);border-radius:999px;padding:1px 10px;font-size:12px;font-weight:700;margin:8px 0 4px}
-.pick p{margin:6px 0;font-size:14px}.pick .ev{color:var(--muted);font-size:13px}
-.liblink{display:inline-block;margin-top:8px;background:linear-gradient(90deg,var(--accent),var(--accent2));color:#fff;border-radius:999px;padding:6px 16px;font-size:13px;font-weight:800;text-decoration:none}
-.copytitle{margin-left:8px;background:transparent;color:var(--accent);border:2px solid var(--accent);border-radius:999px;padding:5px 12px;font-size:13px;cursor:pointer;font-weight:700}
-footer{margin-top:36px;font-size:12.5px;color:var(--muted);line-height:1.7;text-align:center}footer a{color:var(--accent);text-decoration:none}
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;700;900&family=Noto+Sans+TC:wght@400;500;700;900&display=swap');
+:root{--bg:#f7f3ec;--paper:#fffdf7;--ink:#22202a;--muted:#7a7486;--line:#e7dfd2;--accent:#d6455a;--accent2:#3e5c9a;--gold:#c9932b;--shadow:0 1px 2px rgba(34,32,42,.05),0 12px 32px rgba(34,32,42,.08)}
+@media(prefers-color-scheme:dark){:root{--bg:#16141d;--paper:#211e2c;--ink:#f2eee6;--muted:#a79fb5;--line:#37324a;--accent:#ff7a90;--accent2:#8fb0e8;--gold:#e0b45c;--shadow:0 1px 2px rgba(0,0,0,.35),0 12px 32px rgba(0,0,0,.4)}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans TC",-apple-system,"PingFang TC",sans-serif;line-height:1.65}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px 56px}
+header{padding:52px 0 28px;border-bottom:3px double var(--line);text-align:left;position:relative}
+header::before{content:"✦";position:absolute;right:4px;top:44px;font-size:34px;color:var(--gold);opacity:.85}
+.kicker{font-size:13px;letter-spacing:.35em;color:var(--accent);font-weight:900;margin-bottom:10px}
+h1{margin:0;font-family:"Noto Serif TC",serif;font-weight:900;font-size:clamp(28px,5vw,44px);line-height:1.25;letter-spacing:.02em}
+.sub{color:var(--muted);font-size:15px;margin-top:12px}
+.pickchips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 6px;position:sticky;top:0;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);padding:12px 0;z-index:5}
+.pickchip{border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;padding:7px 16px;font-size:14px;cursor:pointer;font-family:inherit;font-weight:700;transition:all .18s}
+.pickchip:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-1px)}
+.pickchip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pickcat{font-family:"Noto Serif TC",serif;font-size:24px;font-weight:900;margin:34px 0 16px;display:flex;align-items:baseline;gap:10px}
+.pickcat::after{content:"";flex:1;border-top:1px solid var(--line)}
+.picks{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.pick{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:20px 20px 18px 24px;box-shadow:var(--shadow);position:relative;overflow:hidden;transition:transform .18s,box-shadow .18s}
+.pick::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:linear-gradient(180deg,var(--accent),var(--gold))}
+.pick:hover{transform:translateY(-3px)}
+.rank{font-family:"Noto Serif TC",serif;font-size:15px;color:var(--gold);font-weight:900;letter-spacing:.15em}
+.newbadge{display:inline-block;background:var(--gold);color:#fff;border-radius:4px;padding:1px 9px;font-size:12px;font-weight:900;margin-left:8px;vertical-align:2px}
+.score{float:right;font-family:"Noto Serif TC",serif;font-weight:900;font-size:26px;color:var(--accent);line-height:1}
+.score small{font-size:12px;color:var(--muted);font-weight:700}
+.pt{font-family:"Noto Serif TC",serif;font-size:19px;font-weight:900;line-height:1.45;margin-top:8px;clear:both}
+.pa{color:var(--muted);font-size:13.5px;margin-top:2px}
+.ptag{display:inline-block;border:1px solid var(--line);color:var(--accent2);border-radius:999px;padding:1px 11px;font-size:12px;font-weight:700;margin:10px 0 2px}
+.pick p{margin:8px 0;font-size:14.5px}
+.pick .ev{color:var(--muted);font-size:13px;border-top:1px dashed var(--line);padding-top:8px}
+.liblink{display:inline-block;margin-top:10px;background:var(--accent);color:#fff;border-radius:8px;padding:7px 16px;font-size:13.5px;font-weight:900;text-decoration:none}
+.liblink:hover{filter:brightness(1.08)}
+.copytitle{margin-left:8px;background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:7px 13px;font-size:13.5px;cursor:pointer;font-family:inherit;font-weight:700}
+.criteria{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin-top:44px}
+.criteria h2{font-family:"Noto Serif TC",serif;margin:0 0 10px;font-size:19px}
+.criteria ul{margin:0;padding-left:20px}.criteria li{margin:6px 0;font-size:14.5px}
+footer{margin-top:36px;font-size:13px;color:var(--muted);line-height:1.8}footer a{color:var(--accent);text-decoration:none}
+@media(max-width:560px){.picks{grid-template-columns:1fr}header{padding-top:36px}}
 </style></head><body><div class="wrap">
-<header><h1>桃園圖書館每月新書精選-AI篩選後分類</h1><div class="sub" id="sub">載入中…</div></header>
+<header><div class="kicker">桃園市立圖書館 · 新書通報</div><h1>桃園圖書館每月新書精選-AI篩選後分類</h1><div class="sub" id="sub">載入中…</div></header>
 <div class="pickchips" id="pickChips"></div><div id="pickBody"></div>
 <section class="criteria"><h2>篩選標準</h2><ul>
 <li><b>只留通過篩選的書</b>：桃園圖書館新進小說逐本詳細查，沒達到標準的直接刪除，不出現在這裡。</li>
@@ -53,7 +63,7 @@ fetch("data.json?t="+Date.now()).then(r=>r.json()).then(DATA=>{
  const card=p=>'<div class="pick">'+(p.month_label?'<span class="newbadge">'+esc(p.month_label)+'</span> ':'')+'<span class="score">★ '+(p.score??'')+' 分</span><div class="pt">'+esc(p.title)+'</div><div class="pa">'+esc(p.author||"")+'</div><span class="ptag">'+esc(p.tag||"")+'</span><p>'+esc(p.reason||"")+'</p><p class="ev">評分：'+esc(p.score_detail||"")+'</p><p class="ev">依據：'+esc(p.evidence||"")+'</p><a class="liblink" target="_blank" rel="noopener" href="'+libUrl(p.search_title||p.title)+'">桃園圖書館查這本</a><button class="copytitle" data-t="'+esc(p.search_title||p.title)+'">複製書名</button></div>';
  const chips=document.getElementById("pickChips"),body=document.getElementById("pickBody");
  const show=i=>{chips.querySelectorAll(".pickchip").forEach((el,j)=>el.classList.toggle("on",j===i));
-  body.innerHTML=(i<0?[{name:'全部（依分數排序）',books:cats.flatMap(c=>c.books).slice().sort((a,b)=>(b.score||0)-(a.score||0))}]:[cats[i]]).map(c=>'<h3 class="pickcat">'+esc(c.name)+'（'+c.books.length+' 部）</h3><div class="picks">'+c.books.map(card).join("")+'</div>').join("");};
+  body.innerHTML=(i<0?[{name:'全部（依分數排序）',books:cats.flatMap(c=>c.books).slice().sort((a,b)=>(b.score||0)-(a.score||0))}]:[cats[i]]).map(c=>'<h3 class="pickcat">'+esc(c.name)+'（'+c.books.length+' 部）</h3><div class="picks">'+c.books.map((b,i)=>card(b,i)).join("")+'</div>').join("");};
  chips.innerHTML=cats.map((c,i)=>'<button class="pickchip" data-i="'+i+'">'+esc(c.name)+' '+c.books.length+'</button>').join("")+'<button class="pickchip" data-i="-1">全部 '+total+'</button>';
  chips.addEventListener("click",e=>{const b=e.target.closest(".pickchip");if(b)show(+b.dataset.i);});
  body.addEventListener("click",async e=>{const b=e.target.closest(".copytitle");if(!b)return;try{await navigator.clipboard.writeText(b.dataset.t);b.textContent="已複製";}catch{b.textContent=b.dataset.t;}setTimeout(()=>b.textContent="複製書名",1500);});
