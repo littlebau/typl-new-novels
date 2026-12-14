@@ -223,7 +223,7 @@ function render(){
     + '<p>' + esc(p.reason || "") + '</p>'
     + '<p class="ev">依據：' + esc(p.evidence || "") + '</p>'
     + '<a class="liblink" target="_blank" rel="noopener" href="' + libUrl(p.search_title || p.title) + '">桃園圖書館查這本</a>'
-</div>';
+    + '<button class="copytitle" data-t="' + esc(p.search_title || p.title) + '">複製書名</button></div>';
   if (DATA.picks_categories) {
     const cats = DATA.picks_categories;
     const wrap = document.createElement("div");
