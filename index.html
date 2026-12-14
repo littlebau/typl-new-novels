@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-Hant"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>桃園圖書館每週新書精選-AI篩選後分類</title>
+<title>桃園圖書館每月新書精選-AI篩選後分類</title>
 <style>
 :root{--bg:#fff5f9;--card:#ffffff;--ink:#33263d;--muted:#8a7a99;--line:#ffd6e8;--accent:#ff5c9e;--accent2:#7c5cff;--accent-ink:#fff;--shadow:0 4px 0 #ffd6e8,0 10px 24px rgba(255,92,158,.15)}
 @media(prefers-color-scheme:dark){:root{--bg:#1d1626;--card:#2a2138;--ink:#f6eefc;--muted:#b8a6cc;--line:#4a3866;--accent:#ff7ab3;--accent2:#a58bff;--accent-ink:#2a1030;--shadow:0 4px 0 #4a3866,0 10px 24px rgba(0,0,0,.4)}}
@@ -32,7 +32,7 @@ h1::before{content:"✦ "}h1::after{content:" ✦"}
 .copytitle{margin-left:8px;background:transparent;color:var(--accent);border:2px solid var(--accent);border-radius:999px;padding:5px 12px;font-size:13px;cursor:pointer;font-weight:700}
 footer{margin-top:36px;font-size:12.5px;color:var(--muted);line-height:1.7;text-align:center}footer a{color:var(--accent);text-decoration:none}
 </style></head><body><div class="wrap">
-<header><h1>桃園圖書館每週新書精選-AI篩選後分類</h1><div class="sub" id="sub">載入中…</div></header>
+<header><h1>桃園圖書館每月新書精選-AI篩選後分類</h1><div class="sub" id="sub">載入中…</div></header>
 <div class="pickchips" id="pickChips"></div><div id="pickBody"></div>
 <section class="criteria"><h2>篩選標準</h2><ul>
 <li><b>只留通過篩選的書</b>：桃園圖書館新進小說逐本詳細查，沒達到標準的直接刪除，不出現在這裡。</li>
@@ -41,16 +41,16 @@ footer{margin-top:36px;font-size:12.5px;color:var(--muted);line-height:1.7;text-
 <li><b>續集可以</b>：新進的是續集也收，喜歡再回頭借前面的集數，卡片會註明從第 1 集借起。</li>
 <li><b>偏成人的不收</b>：婚姻、職場、成人言情、沉重社會派、性描寫，證據再強也刪除。</li>
 <li><b>查無證據不硬推</b>：查不到銷量、改編、得獎或討論證據的，不編造，直接刪除。</li>
-<li><b>評分排序</b>：總分 100＝證據 45（名作者只看代表作銷量；銷量、榜單、得獎；改編不算）＋擴展視野 20＋口碑討論 20＋輕鬆好讀 15。輕鬆愉快好閱讀的往上、沉重的往下，真的太沉重的直接刪除。分數高排前面，每本顯示分數明細。</li><li>每本附推薦原因、依據與桃園圖書館查詢連結；每週一更新新進書，逐本徹查。</li>
+<li><b>評分排序</b>：總分 100＝證據 45（名作者只看代表作銷量；銷量、榜單、得獎；改編不算）＋擴展視野 20＋口碑討論 20＋輕鬆好讀 15。輕鬆愉快好閱讀的往上、沉重的往下，真的太沉重的直接刪除。分數高排前面，每本顯示分數明細。</li><li>每本附推薦原因、依據與桃園圖書館查詢連結；每月更新新進書，逐本徹查。</li>
 </ul></section>
-<footer>資料來源：<a href="https://webpac.typl.gov.tw/newArrivals" target="_blank" rel="noopener">桃園市立圖書館新書通報</a>，每週一更新。證據來源：博客來、金石堂、誠品、Readmoo 暢銷榜，出版社與書店頁面，PTT、Threads 討論，維基百科。</footer>
+<footer>資料來源：<a href="https://webpac.typl.gov.tw/newArrivals" target="_blank" rel="noopener">桃園市立圖書館新書通報</a>，每月更新。證據來源：博客來、金石堂、誠品、Readmoo 暢銷榜，出版社與書店頁面，PTT、Threads 討論，維基百科。</footer>
 </div><script>
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 fetch("data.json?t="+Date.now()).then(r=>r.json()).then(DATA=>{
  const cats=DATA.picks_categories||[], total=cats.reduce((n,c)=>n+c.books.length,0);
- document.getElementById("sub").textContent=`給青少年多涉獵好書 · 通過篩選 ${total} 部 · 每本標示哪一週新進 · 更新 ${DATA.updated||""}`;
+ document.getElementById("sub").textContent=`給青少年多涉獵好書 · 通過篩選 ${total} 部 · 每本標示哪一月新進 · 更新 ${DATA.updated||""}`;
  const libUrl=q=>"https://webpac.typl.gov.tw/search?searchField=FullText&searchInput="+encodeURIComponent(q);
- const card=p=>'<div class="pick">'+(p.first_seen?'<span class="newbadge">'+esc(p.first_seen)+' 那週新進</span> ':'')+'<span class="score">★ '+(p.score??'')+' 分</span><div class="pt">'+esc(p.title)+'</div><div class="pa">'+esc(p.author||"")+'</div><span class="ptag">'+esc(p.tag||"")+'</span><p>'+esc(p.reason||"")+'</p><p class="ev">評分：'+esc(p.score_detail||"")+'</p><p class="ev">依據：'+esc(p.evidence||"")+'</p><a class="liblink" target="_blank" rel="noopener" href="'+libUrl(p.search_title||p.title)+'">桃園圖書館查這本</a><button class="copytitle" data-t="'+esc(p.search_title||p.title)+'">複製書名</button></div>';
+ const card=p=>'<div class="pick">'+(p.month_label?'<span class="newbadge">'+esc(p.month_label)+'</span> ':'')+'<span class="score">★ '+(p.score??'')+' 分</span><div class="pt">'+esc(p.title)+'</div><div class="pa">'+esc(p.author||"")+'</div><span class="ptag">'+esc(p.tag||"")+'</span><p>'+esc(p.reason||"")+'</p><p class="ev">評分：'+esc(p.score_detail||"")+'</p><p class="ev">依據：'+esc(p.evidence||"")+'</p><a class="liblink" target="_blank" rel="noopener" href="'+libUrl(p.search_title||p.title)+'">桃園圖書館查這本</a><button class="copytitle" data-t="'+esc(p.search_title||p.title)+'">複製書名</button></div>';
  const chips=document.getElementById("pickChips"),body=document.getElementById("pickBody");
  const show=i=>{chips.querySelectorAll(".pickchip").forEach((el,j)=>el.classList.toggle("on",j===i));
   body.innerHTML=(i<0?[{name:'全部（依分數排序）',books:cats.flatMap(c=>c.books).slice().sort((a,b)=>(b.score||0)-(a.score||0))}]:[cats[i]]).map(c=>'<h3 class="pickcat">'+esc(c.name)+'（'+c.books.length+' 部）</h3><div class="picks">'+c.books.map(card).join("")+'</div>').join("");};
