@@ -69,6 +69,9 @@
   .pick p{margin:6px 0;font-size:14px}
   .pick .ev{color:var(--muted);font-size:13px}
 
+  .pickchips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
+  .pickchip{border:1px solid var(--border);background:var(--card);color:var(--text);border-radius:999px;padding:6px 14px;font-size:14px;cursor:pointer}
+  .pickchip.on{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);font-weight:700}
   .pickcat{font-size:17px;font-weight:800;margin:20px 0 10px}
   .liblink{display:inline-block;margin-top:8px;background:var(--accent);color:var(--accent-ink);
     border-radius:999px;padding:5px 14px;font-size:13px;font-weight:700;text-decoration:none}
@@ -220,10 +223,26 @@ function render(){
     + '<p class="ev">依據：' + esc(p.evidence || "") + '</p>'
     + '<a class="liblink" target="_blank" rel="noopener" href="' + libUrl(p.search_title || p.title) + '">桃園圖書館查這本</a></div>';
   if (DATA.picks_categories) {
-    document.getElementById("picks").outerHTML = DATA.picks_categories.map(c =>
-      '<h3 class="pickcat">' + esc(c.name) + '（' + c.books.length + ' 部）</h3>'
-      + '<div class="picks">' + c.books.map(pickCard).join("") + '</div>'
-    ).join("");
+    const cats = DATA.picks_categories;
+    const wrap = document.createElement("div");
+    wrap.innerHTML = '<div class="pickchips" id="pickChips"></div><div id="pickBody"></div>';
+    document.getElementById("picks").outerHTML = "";
+    document.getElementById("picksNote").after(wrap);
+    const chips = wrap.querySelector("#pickChips"), body = wrap.querySelector("#pickBody");
+    const show = i => {
+      chips.querySelectorAll(".pickchip").forEach((el,j)=>el.classList.toggle("on", j===i));
+      const list = i < 0 ? cats : [cats[i]];
+      body.innerHTML = list.map(c =>
+        '<h3 class="pickcat">' + esc(c.name) + '（' + c.books.length + ' 部）</h3>'
+        + '<div class="picks">' + c.books.map(pickCard).join("") + '</div>'
+      ).join("");
+    };
+    chips.innerHTML = cats.map((c,i)=>'<button class="pickchip" data-i="'+i+'">'+esc(c.name)+' '+c.books.length+'</button>').join("")
+      + '<button class="pickchip" data-i="-1">全部</button>';
+    chips.addEventListener("click", e => {
+      const b = e.target.closest(".pickchip"); if (b) show(+b.dataset.i);
+    });
+    show(0);
   } else {
     document.getElementById("picks").innerHTML = (DATA.picks || []).map(pickCard).join("");
   }
