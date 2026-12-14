@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>桃園圖書館新書小說</title>
+<style>
+  :root{
+    --bg:#f3f1ea; --card:#fffdf8; --ink:#2a2419; --muted:#7d7461;
+    --line:#e3dcc9; --accent:#9a6a1f; --accent-ink:#fff;
+    --shadow:0 1px 2px rgba(42,36,25,.05),0 8px 24px rgba(42,36,25,.06);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#171410; --card:#211c15; --ink:#f0e9da; --muted:#a89a80;
+      --line:#3a3222; --accent:#d9a84e; --accent-ink:#241c0d;
+      --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.35); }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,"PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif;
+    line-height:1.55;font-variant-numeric:tabular-nums}
+  .wrap{max-width:880px;margin:0 auto;padding:24px 16px 48px}
+  header h1{margin:0;font-size:25px;letter-spacing:.02em}
+  .sub{color:var(--muted);font-size:14px;margin-top:4px}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:16px;
+    padding:14px 16px;box-shadow:var(--shadow)}
+  .stat .n{font-size:32px;font-weight:800;line-height:1.1}
+  .stat .l{color:var(--muted);font-size:13px;margin-top:2px}
+  .stat.hot{border:1.5px solid var(--accent)}
+  .stat.hot .n{color:var(--accent)}
+  .note{color:var(--muted);font-size:13px;margin-top:10px}
+  h2.sec{font-size:18px;margin:28px 0 10px}
+  .filterbox{background:var(--card);border:1px solid var(--line);border-radius:16px;
+    padding:14px 16px;box-shadow:var(--shadow)}
+  .frow{margin-top:12px}
+  .frow:first-child{margin-top:0}
+  .flabel{font-size:13px;color:var(--muted);font-weight:700;margin-bottom:7px}
+  .chips{display:flex;flex-wrap:wrap;gap:7px}
+  .chip{border:1px solid var(--line);background:var(--bg);color:var(--ink);
+    border-radius:999px;padding:6px 13px;font-size:14px;cursor:pointer;font-family:inherit}
+  .chip .c{color:var(--muted);font-size:12px;margin-left:4px}
+  .chip.on{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);font-weight:700}
+  .chip.on .c{color:var(--accent-ink);opacity:.8}
+  .tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}
+  .tools input{flex:1;min-width:180px;padding:10px 14px;border-radius:999px;
+    border:1px solid var(--line);background:var(--card);color:var(--ink);
+    font-size:15px;font-family:inherit}
+  .count{color:var(--muted);font-size:14px;margin:14px 2px 6px}
+  .count b{color:var(--accent);font-size:17px}
+  .book{background:var(--card);border:1px solid var(--line);border-radius:12px;
+    padding:10px 14px;margin-top:8px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;
+    box-shadow:var(--shadow)}
+  .book .t{font-size:15.5px;font-weight:600}
+  .book .meta{margin-left:auto;color:var(--muted);font-size:12.5px;white-space:nowrap}
+  .badge{background:var(--accent);color:var(--accent-ink);border-radius:999px;
+    padding:1px 9px;font-size:11.5px;font-weight:700;white-space:nowrap}
+  .tag{border:1px solid var(--line);border-radius:999px;padding:0 8px;
+    font-size:11.5px;color:var(--muted);white-space:nowrap}
+
+  .picks{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+  .pick{background:var(--card);border:1.5px solid var(--accent);border-radius:16px;
+    padding:14px 16px;box-shadow:var(--shadow)}
+  .pick .rank{color:var(--accent);font-weight:800;font-size:13px}
+  .pick .pt{font-size:17px;font-weight:800;margin:2px 0}
+  .pick .pa{color:var(--muted);font-size:13px}
+  .pick .ptag{display:inline-block;background:var(--accent);color:var(--accent-ink);
+    border-radius:999px;padding:1px 10px;font-size:12px;font-weight:700;margin:8px 0 4px}
+  .pick p{margin:6px 0;font-size:14px}
+  .pick .ev{color:var(--muted);font-size:13px}
+
+  .pickcat{font-size:17px;font-weight:800;margin:20px 0 10px}
+  .liblink{display:inline-block;margin-top:8px;background:var(--accent);color:var(--accent-ink);
+    border-radius:999px;padding:5px 14px;font-size:13px;font-weight:700;text-decoration:none}
+  footer{margin-top:36px;font-size:12.5px;color:var(--muted);line-height:1.7}
+  footer a{color:var(--accent);text-decoration:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>桃園圖書館新書小說</h1>
+    <div class="sub" id="sub">載入中…</div>
+  </header>
+
+  <div class="stats">
+    <div class="stat hot"><div class="n" id="weekNew">–</div><div class="l">本週新增（本）</div></div>
+    <div class="stat"><div class="n" id="total">–</div><div class="l">收集總數（本）</div></div>
+    <div class="stat"><div class="n" id="catCount">–</div><div class="l">分類（類）</div></div>
+  </div>
+  <div class="note" id="weekNote"></div>
+
+
+  <h2 class="sec">青少年推薦清單</h2>
+  <div class="note" id="picksNote"></div>
+  <div class="picks" id="picks" style="margin-top:12px"></div>
+
+  <h2 class="sec">篩選新書</h2>
+  <div class="filterbox">
+    <div class="frow">
+      <div class="flabel">新書分類（點一個分類，再用下面兩排繼續縮小）</div>
+      <div class="chips" id="catChips"></div>
+    </div>
+    <div class="frow">
+      <div class="flabel">收集時間</div>
+      <div class="chips" id="timeChips"></div>
+    </div>
+    <div class="frow">
+      <div class="flabel">卷數</div>
+      <div class="chips" id="volChips"></div>
+    </div>
+  </div>
+
+  <div class="tools">
+    <input id="q" type="search" placeholder="搜尋書名（可再縮小）…">
+    <button class="chip" id="reset" type="button">清除全部篩選</button>
+  </div>
+  <div class="count" id="count"></div>
+  <div id="list"></div>
+
+  <footer>
+    資料來源：<a href="https://webpac.typl.gov.tw/newArrivals" target="_blank" rel="noopener">桃園市立圖書館新書通報</a>，每週一更新。網站不顯示入庫分館，想借的書到館藏查詢頁搜書名就知道哪個分館有。
+  </footer>
+</div>
+
+<script>
+let DATA = null;
+const sel = { cat: "全部", time: "全部", vol: "全部" };
+
+function volOf(title){
+  const t = title;
+  // 卷數常不在書名結尾（後面還有副標或英文名），要整串找，不能只看結尾。
+  if (/[.\s(（](中|下)(?:[)）]|[,，:：=.\s]|$)/.test(t) || t.includes("後章")) return "續集";
+  if (/第[二三四五六七八九十]+部/.test(t)) return "續集";
+  const numRe = /(?:^|[.\s!！(（])(\d{1,2}(?:\.\d)?)(?=[)）\s,，:：=]|$)/g;
+  let m;
+  while ((m = numRe.exec(t)) !== null){
+    // 跳過「13.67」這種書名本身的小數：分隔點前面緊貼著數字
+    const sepAt = m.index + m[0].indexOf(m[1]) - 1;
+    if (sepAt > 0 && /\d/.test(t[sepAt - 1]) && t[sepAt] === ".") continue;
+    return parseFloat(m[1]) === 1 ? "第 1 集" : "續集";
+  }
+  // 數字直接黏在書名後：抱歉04、餐廳1:、Logic3,
+  if (!/\d:\d/.test(t)){
+    const suf = t.match(/([^\d\s.])(\d{1,2})(?=[,，:：]|$)/);
+    if (suf) return parseInt(suf[2], 10) === 1 ? "第 1 集" : "續集";
+  }
+  const cn = t.match(/(?:卷|[.\s(（])([一二三四五六七八九十參肆伍陸柒捌玖拾]+)(?=[)）\s,，:：=.]|$)/);
+  if (cn) return cn[1] === "一" ? "第 1 集" : "續集";
+  const part = t.match(/第([一二三四五六七八九十]+)(?:部|冊|卷)/);
+  if (part) return part[1] === "一" ? "第 1 集" : "續集";
+  if (/[.\s](II|III|IV|V)(?=[\s=]|$)/.test(t)) return "續集";
+  if (/[.\s(（]上(?=[)）\s,，:：=]|$)/.test(t) || t.includes("前章")) return "第 1 集";
+  return "單冊";
+}
+function esc(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;"); }
+
+function filtered(){
+  const q = document.getElementById("q").value.trim();
+  return DATA.books.filter(b =>
+    (sel.cat === "全部" || (b.category || "未分類") === sel.cat) &&
+    (sel.time === "全部" || (sel.time === "本週新出現" ? b.new_this_week : !b.new_this_week)) &&
+    (sel.vol === "全部" || volOf(b.title) === sel.vol) &&
+    (!q || b.title.includes(q)));
+}
+function chipRow(elId, options, key){
+  const el = document.getElementById(elId);
+  el.innerHTML = options.map(([name, cnt]) =>
+    '<button type="button" class="chip' + (sel[key] === name ? " on" : "")
+    + '" data-v="' + esc(name) + '">' + esc(name)
+    + (cnt != null ? '<span class="c">' + cnt + '</span>' : "") + "</button>"
+  ).join("");
+  el.querySelectorAll(".chip").forEach(c => c.addEventListener("click", () => {
+    sel[key] = c.dataset.v; render();
+  }));
+}
+function render(){
+  const cats = Object.entries(DATA.categories).sort((a,b)=>b[1]-a[1]);
+  chipRow("catChips", [["全部", DATA.total]].concat(cats), "cat");
+  const newCnt = DATA.books.filter(b=>b.new_this_week).length;
+  chipRow("timeChips", [["全部", DATA.total], ["本週新出現", newCnt],
+    ["之前收集", DATA.total - newCnt]], "time");
+  const vols = ["第 1 集", "續集", "單冊"].map(v =>
+    [v, DATA.books.filter(b=>volOf(b.title)===v).length]);
+  chipRow("volChips", [["全部", DATA.total]].concat(vols), "vol");
+
+  const books = filtered();
+  document.getElementById("count").innerHTML =
+    "篩選後剩 <b>" + books.length + "</b> 本";
+  document.getElementById("list").innerHTML = books.map(b =>
+    '<div class="book"><span class="t">' + esc(b.title) + "</span>"
+    + (b.category ? '<span class="tag">' + esc(b.category) + "</span>" : "")
+    + '<span class="tag">' + volOf(b.title) + "</span>"
+    + (b.new_this_week ? '<span class="badge">本週新出現</span>' : "")
+    + '<span class="meta">' + b.first_seen + " 收集</span></div>"
+  ).join("") || '<div class="count">沒有符合的書，換個篩選試試。</div>';
+}
+(async function(){
+  try{
+    const r = await fetch("data.json?t=" + Date.now());
+    DATA = await r.json();
+  }catch(e){
+    document.getElementById("sub").textContent = "資料載入失敗，請重新整理。";
+    return;
+  }
+  document.getElementById("sub").textContent =
+    "自 " + DATA.collecting_since + " 起收集・更新日期：" + DATA.updated + "（每週一更新）";
+  document.getElementById("weekNew").textContent = DATA.week_new_count;
+  document.getElementById("total").textContent = DATA.total;
+  document.getElementById("catCount").textContent = Object.keys(DATA.categories).length;
+  document.getElementById("weekNote").textContent = DATA.week_note || "";
+
+  document.getElementById("picksNote").textContent = DATA.picks_note || "";
+  const libUrl = q => "https://webpac.typl.gov.tw/search?searchField=FullText&searchInput=" + encodeURIComponent(q);
+  const pickCard = p =>
+    '<div class="pick"><div class="pt">' + esc(p.title) + '</div>'
+    + '<div class="pa">' + esc(p.author || "") + '</div>'
+    + '<span class="ptag">' + esc(p.tag || "") + '</span>'
+    + '<p>' + esc(p.reason || "") + '</p>'
+    + '<p class="ev">依據：' + esc(p.evidence || "") + '</p>'
+    + '<a class="liblink" target="_blank" rel="noopener" href="' + libUrl(p.search_title || p.title) + '">桃園圖書館查這本</a></div>';
+  if (DATA.picks_categories) {
+    document.getElementById("picks").outerHTML = DATA.picks_categories.map(c =>
+      '<h3 class="pickcat">' + esc(c.name) + '（' + c.books.length + ' 部）</h3>'
+      + '<div class="picks">' + c.books.map(pickCard).join("") + '</div>'
+    ).join("");
+  } else {
+    document.getElementById("picks").innerHTML = (DATA.picks || []).map(pickCard).join("");
+  }
+  document.getElementById("q").addEventListener("input", render);
+  document.getElementById("reset").addEventListener("click", () => {
+    sel.cat = sel.time = sel.vol = "全部";
+    document.getElementById("q").value = "";
+    render();
+  });
+  render();
+})();
+</script>
+</body>
+</html>

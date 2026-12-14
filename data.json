@@ -1,0 +1,2275 @@
+{
+ "updated": "2026-12-14",
+ "collecting_since": "2026-12-10",
+ "total": 333,
+ "week_new_count": 57,
+ "week_note": "本週主要五類（日本、中國、臺灣、韓國、美國小說）較 12/10 增加 57 本；清單標「本週新出現」的是第一頁新出現的 24 本。圖書館網站只提供月份篩選、不顯示入庫日期與分館，12/14 已建立完整基準，下週起逐筆比對、本週新增就是精確數字。",
+ "categories": {
+  "中國小說": 106,
+  "日本小說": 107,
+  "韓國小說": 33,
+  "臺灣小說": 36,
+  "英國小說": 10,
+  "法國小說": 3,
+  "美國小說": 18,
+  "比利時小說": 1,
+  "瑞士小說": 1,
+  "小說": 4,
+  "瑞典小說": 2,
+  "澳洲小說": 2,
+  "泰國小說": 2,
+  "長篇小說": 2,
+  "德國小說": 2,
+  "推理小說": 3,
+  "武俠小說": 1
+ },
+ "books": [
+  {
+   "title": "浮世初繪.餘香",
+   "first_seen": "2026-12-10",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "疫狐紀",
+   "first_seen": "2026-12-10",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "在地下城尋求邂逅是否搞錯了什麼掌篇集. 1",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "魔女之旅. 24 = The journey of Elaina",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "我培育的S級們. 2 = My S-calss hunter",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "韓國小說"
+  },
+  {
+   "title": "我培育的S級們. 1 = My S-calss hunter",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "韓國小說"
+  },
+  {
+   "title": "另一個我. 1 = Half of me",
+   "first_seen": "2026-12-14",
+   "new_this_week": true,
+   "category": "韓國小說"
+  },
+  {
+   "title": "誰說本座揣崽碰瓷. 2",
+   "first_seen": "2026-12-14",
+   "new_this_week": true,
+   "category": "中國小說"
+  },
+  {
+   "title": "誰說本座揣崽碰瓷. 3",
+   "first_seen": "2026-12-14",
+   "new_this_week": true,
+   "category": "中國小說"
+  },
+  {
+   "title": "誰說本座揣崽碰瓷. 1",
+   "first_seen": "2026-12-14",
+   "new_this_week": true,
+   "category": "中國小說"
+  },
+  {
+   "title": "穿進戀愛遊戲當神官. 3 = Through the romance game as a priest",
+   "first_seen": "2026-12-14",
+   "new_this_week": true,
+   "category": "臺灣小說"
+  },
+  {
+   "title": "醉金盞. 六",
+   "first_seen": "2026-12-14",
+   "new_this_week": true,
+   "category": "中國小說"
+  },
+  {
+   "title": "醉金盞. 五",
+   "first_seen": "2026-12-14",
+   "new_this_week": true,
+   "category": "中國小說"
+  },
+  {
+   "title": "醉金盞. 一",
+   "first_seen": "2026-12-14",
+   "new_this_week": true,
+   "category": "中國小說"
+  },
+  {
+   "title": "瑕疵新娘. 2, 夢迴過往",
+   "first_seen": "2026-12-14",
+   "new_this_week": true,
+   "category": "日本小說"
+  },
+  {
+   "title": "變成伯爵家的混混(5) Lout of count's family",
+   "first_seen": "2026-12-14",
+   "new_this_week": true,
+   "category": "韓國小說"
+  },
+  {
+   "title": "美麗新世界 = Brave new world",
+   "first_seen": "2026-12-14",
+   "new_this_week": true,
+   "category": "英國小說"
+  },
+  {
+   "title": "變成伯爵家的混混(6) Lout of count's family",
+   "first_seen": "2026-12-14",
+   "new_this_week": true,
+   "category": "韓國小說"
+  },
+  {
+   "title": "異鄉人",
+   "first_seen": "2026-12-14",
+   "new_this_week": true,
+   "category": "法國小說"
+  },
+  {
+   "title": "飢餓遊戲前傳 : 黎明收割",
+   "first_seen": "2026-12-14",
+   "new_this_week": true,
+   "category": "美國小說"
+  },
+  {
+   "title": "愛最後停留的地方",
+   "first_seen": "2026-12-14",
+   "new_this_week": true,
+   "category": "日本小說"
+  },
+  {
+   "title": "玩玩的戀愛關係. 1",
+   "first_seen": "2026-12-14",
+   "new_this_week": true,
+   "category": "日本小說"
+  },
+  {
+   "title": "敗北女角太多了!. 8.5",
+   "first_seen": "2026-12-14",
+   "new_this_week": true,
+   "category": "日本小說"
+  },
+  {
+   "title": "身為女僕這是當然的。 : 遭受誣陷的萬能女僕決定踏上旅途. 2",
+   "first_seen": "2026-12-14",
+   "new_this_week": true,
+   "category": "日本小說"
+  },
+  {
+   "title": "在男女比1:5的世界裡你以為還能正常生活嗎? : 當感情濃烈的女孩們被無自覺男生耍得團團轉. 2",
+   "first_seen": "2026-12-14",
+   "new_this_week": true,
+   "category": "日本小說"
+  },
+  {
+   "title": "轉生公主與天才千金的魔法革命. 11",
+   "first_seen": "2026-12-14",
+   "new_this_week": true,
+   "category": "日本小說"
+  },
+  {
+   "title": "Re:從零開始的異世界生活Ex. 6, 劍鬼戰歌",
+   "first_seen": "2026-12-14",
+   "new_this_week": true,
+   "category": "日本小說"
+  },
+  {
+   "title": "桃花源沒事兒",
+   "first_seen": "2026-12-14",
+   "new_this_week": true,
+   "category": "中國小說"
+  },
+  {
+   "title": "燈花笑. 六",
+   "first_seen": "2026-12-14",
+   "new_this_week": true,
+   "category": "中國小說"
+  },
+  {
+   "title": "燈花笑. 五",
+   "first_seen": "2026-12-14",
+   "new_this_week": true,
+   "category": "中國小說"
+  },
+  {
+   "title": "接近無限透明的藍",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "不要去找北投那間房子",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "臺灣小說"
+  },
+  {
+   "title": "魔女裁判的辯護人",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "神使劇場 : 螢的引路燈",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "臺灣小說"
+  },
+  {
+   "title": "光的所在",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "對男人一無所知的我",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "比利時小說"
+  },
+  {
+   "title": "責任",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "蒙罕城傳奇",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "臺灣小說"
+  },
+  {
+   "title": "萌芽",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "胡言 = Nonsense",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "臺灣小說"
+  },
+  {
+   "title": "塊肉餘生記",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "英國小說"
+  },
+  {
+   "title": "海角一樂園 : 英語閱讀素養課 聽說讀寫, 得心應手",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "瑞士小說"
+  },
+  {
+   "title": "漕河養家日常. 一",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "漕河養家日常. 三",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "漕河養家日常. 四",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "漕河養家日常. 二",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "美德的徘徊",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "午後的曳航 = the sailor who fell from grace with the sea",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "經過你身旁的那個少女名字",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "韓國小說"
+  },
+  {
+   "title": "獸之戲",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "晴天, 有時召喚水母",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "紫色姊妹花",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "美國小說"
+  },
+  {
+   "title": "才華鑑定人 : 一眼看出作家潛力的小說編輯",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "小說"
+  },
+  {
+   "title": "間山尋物所",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "條條大路通陰間",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "臺灣小說"
+  },
+  {
+   "title": "難題特別多的餐廳 = The ghost restaurant",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "榜下貴婿. 卷參",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "榜下貴婿. 卷肆",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "追殺黎明",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "美國小說"
+  },
+  {
+   "title": "廚師太多了",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "美國小說"
+  },
+  {
+   "title": "冰菓",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "穿著Prada的惡魔",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "美國小說"
+  },
+  {
+   "title": "變成伯爵家的混混. 8 = Lout of count's family",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "韓國小說"
+  },
+  {
+   "title": "森林之神",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "美國小說"
+  },
+  {
+   "title": "是誰埋藏了那孩子",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "美國小說"
+  },
+  {
+   "title": "鋼鐵德魯伊. 1, 追獵",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "美國小說"
+  },
+  {
+   "title": "一袋彈珠",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "法國小說"
+  },
+  {
+   "title": "不可逆少年",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "裝幀師",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "英國小說"
+  },
+  {
+   "title": "煮熊的人",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "瑞典小說"
+  },
+  {
+   "title": "兩人的freestyle",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "臺灣小說"
+  },
+  {
+   "title": "我培育的S級們. 4 = My S-calss hunter",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "韓國小說"
+  },
+  {
+   "title": "請問, 西出口怎麼走? = Lost in the west exit",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "臺灣小說"
+  },
+  {
+   "title": "不起眼王女的格差婚姻生活. 2",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "我培育的S級們. 3 = My S-calss hunter",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "韓國小說"
+  },
+  {
+   "title": "浸夢門",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "臺灣小說"
+  },
+  {
+   "title": "帶錯護身符的夜晚 = Punchlines and poltergeists : the night with the wrong amulet",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "臺灣小說"
+  },
+  {
+   "title": "反正人是要吃魚的",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "臺灣小說"
+  },
+  {
+   "title": "古書食堂再出發 : 在神保町重逢吧!",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "心碎家園",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "英國小說"
+  },
+  {
+   "title": "上尚五金百貨",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "臺灣小說"
+  },
+  {
+   "title": "十字殺手",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "英國小說"
+  },
+  {
+   "title": "86-不存在的戰區. 14, Paint it black Eighty six",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "寂靜工廠",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "英國小說"
+  },
+  {
+   "title": "夏洛克+偵探學園. Logic3, 當烏鴉染上虹色之時",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "回憶乘風之島",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "無用聖女的異世界美食之旅 : 憑藉隱藏技能召喚露營車. 1",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "花開錦繡. 三",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "花開錦繡. 五",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "花開錦繡. 六",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "花開錦繡. 七",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "孤寂的形體 = The contour of solitude",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "誰在說謊",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "英國小說"
+  },
+  {
+   "title": "孤狗樂園",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "臺灣小說"
+  },
+  {
+   "title": "血與寶藏",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "澳洲小說"
+  },
+  {
+   "title": "馬里.艾密達的七天七夜",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "英國小說"
+  },
+  {
+   "title": "小事",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "瑞典小說"
+  },
+  {
+   "title": "蟬.廚師.螳螂.間諜 = The cicada, the mantis, and bird",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "臺灣小說"
+  },
+  {
+   "title": "狼人劫",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "月收多少, 才會幸福: 6個女子的理財故事",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "轟動京城嫁棄子(一)",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "黃房子 Sisters in yellow",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "團寵拒絕悲劇收場(上)",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "團寵拒絕悲劇收場(中)",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "宋家燈鋪: 狀元燈師. 上",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "團寵拒絕悲劇收場(下)",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "轟動京城嫁棄子(二)",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "轟動京城嫁棄子(三)",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "轟動京城嫁棄子(四)",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "暗戀的減分法則",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "臺灣小說"
+  },
+  {
+   "title": "最強廢渣皇子暗中活躍於帝位之爭: 佯裝無能的SS級皇子背地支配王位繼承戰. 8",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "都市傳說第三部(2)： 永樂鎮魂樓",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "臺灣小說"
+  },
+  {
+   "title": "都市傳說第三部(1): 神奇扭蛋機",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "臺灣小說"
+  },
+  {
+   "title": "相遇, 在日之出公園",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "宋家燈鋪: 狀元燈師. 下",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "加速世界. 28, 夜之女神 Accel world",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "安逸領主的愉快領地防衛. 3, 用生產系魔術將無名村改造成最強要塞都市",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "一覺醒來就有了最強裝備跟太空船: 決定以自家獨棟建築為目標當傭兵自由過活",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "轉學後班上的清純可愛美少女, 竟是小時候玩在一起的哥兒們. 9",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "戰神寵妻日常(四)",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "戰神寵妻日常(三)",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "咖啡館推理事件簿. 3, 令人心慌的咖啡香",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "初心村的偵探事務所. 2: 不應存在之毒",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "臺灣小說"
+  },
+  {
+   "title": "驚山月. 五",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "變成伯爵家的混混(7) Lout of count's family",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "韓國小說"
+  },
+  {
+   "title": "男配角罷工後會發生的事. 6 = When the third wheel strikes back",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "韓國小說"
+  },
+  {
+   "title": "為怪談點燈. 3",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "臺灣小說"
+  },
+  {
+   "title": "下堂妾招婿. 卷四",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "下堂妾招婿. 卷三",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "下堂妾招婿. 卷一",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "獵人只想安靜生活. 4 = The hunter's gonna lay low",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "韓國小說"
+  },
+  {
+   "title": "蘿倫的本日新老公",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "英國小說"
+  },
+  {
+   "title": "二等武神. 1",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "韓國小說"
+  },
+  {
+   "title": "你的夏天還好嗎?",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "韓國小說"
+  },
+  {
+   "title": "砂之器",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "侯爺聞香請低頭",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "臺灣小說"
+  },
+  {
+   "title": "影后把史書掀了. 上",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "臺灣小說"
+  },
+  {
+   "title": "影后把史書掀了. 下",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "臺灣小說"
+  },
+  {
+   "title": "小書痴的下剋上: 漢娜蘿蕾貴族院五年級生. II",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "差點在迷宮深處被信任的夥伴殺掉, 但靠著天賜技能「無限扭蛋」獲得等級9999的夥伴, 我要向前隊友和世界展開復仇&「給他們好看!」. 8",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "轉生後的大聖女, 極力隱瞞聖女的身分. 6",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "原本只是跟全校第一美少女商量彼此摯友的戀愛煩惱, 不知不覺間她竟成為我最親近的存在. 1",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "兼職家事服務的我, 意外被校園第一美少女全家人所喜愛. 4",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "十日終焉. III = Ten day ultimatum",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "Mr.fanboy. 上",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "泰國小說"
+  },
+  {
+   "title": "Mr.fanboy. 下",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "泰國小說"
+  },
+  {
+   "title": "十日終焉. IV = Ten day ultimatum",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "史詩級領地設計師. 2",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "韓國小說"
+  },
+  {
+   "title": "史詩級領地設計師. 1",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "韓國小說"
+  },
+  {
+   "title": "就算是文科生，到異世界也不必感到抱歉04",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "韓國小說"
+  },
+  {
+   "title": "就算是文科生, 到異世界也不必感到抱歉. 第一部. 5",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "韓國小說"
+  },
+  {
+   "title": "重返世界盡頭的咖啡館: 我想要的人生是什麼?",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "美國小說"
+  },
+  {
+   "title": "架空犯",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "在小山和小山之間 = Over her hills",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "繡球花之下 = Labyrinth of hortensia and the minotaur",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "全車都是嫌疑犯",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "澳洲小說"
+  },
+  {
+   "title": "葬禮太多, 婚禮太少: 週四謀殺俱樂部. V",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "英國小說"
+  },
+  {
+   "title": "重生使用說明書. 13 = Regressor instruction manual",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "韓國小說"
+  },
+  {
+   "title": "她撕了娘娘的劇本. 下",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "她撕了娘娘的劇本. 中",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "她撕了娘娘的劇本. 上",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "身為女僕這是當然的。: 遭受誣陷的萬能女僕決定踏上旅途. 3",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "魔術師庫諾看得見一切. 3 = Kunon the sorcerer can see through",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "魔術師庫諾看得見一切. Kunon the sorcerer can see through 2",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "焗腦人: 2026桃園鍾肇政文學獎長篇小說首獎",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "長篇小說"
+  },
+  {
+   "title": "趨近無限 2026桃園鍾肇政文學獎得獎作品集",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "長篇小說"
+  },
+  {
+   "title": "[典藏版]亞爾斯蘭戰記. 1, 王都烈焰",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "京都紅莊奇譚. 四, 詛咒在朱夏中愛戀",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "自覺: 隱蔽搜查. 5.5",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "去就: 隱蔽搜查. 6",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "棲月: 隱蔽搜查. 7",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "此時此刻",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "德國小說"
+  },
+  {
+   "title": "你好我吃一點: 台灣小說的美味盛宴 = A feast of Taiwanese fiction: let me have a bite",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "臺灣小說"
+  },
+  {
+   "title": "愛情物理變化",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "臺灣小說"
+  },
+  {
+   "title": "轉生成女性向遊戲只有毀滅END的壞人大小姐. 14",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "輪迴第7次的壞人大小姐 在原本的敵國自由自在地享受新娘生活. 5",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "輪迴第7次的壞人大小姐 在原本的敵國自由自在地享受新娘生活. 4",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "成為悲劇元凶的最強異端, 最後頭目女王為了人民犧牲奉獻. 6",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "阿爾戈. 後章: 英雄命運: 在地下城尋求邂逅是否搞錯了什麼 英雄譚 = Argonaut",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "阿爾戈. 前章: 小丑行進: 在地下城尋求邂逅是否搞錯了什麼 英雄譚 = Argonaut",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "在地下城尋求邂逅是否搞錯了什麼 眷族編年史 episode琉. 2",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "魔女之旅. 23 = The journey of Elaina",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "魔女之旅 學園物語. 2 = School story of wandering witches",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "小書痴的下剋上Fanbook(8): 為了成為圖書管理員不擇手段!",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "巫女珞: 珞珞如石",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "臺灣小說"
+  },
+  {
+   "title": "宙斯的奮擊 = Strike of Zeus",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "公主的高跟鞋",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "臺灣小說"
+  },
+  {
+   "title": "他的情話不動聽",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "旅途上: 公路文學的經典創始作",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "美國小說"
+  },
+  {
+   "title": "倚近",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "而那個女孩被煮死在二樓 = and the girl was boiled on the 2nd floor.",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "千禧年後台灣文學社群的生產與介入: 以「小說家讀者」為觀察核心",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "臺灣小說"
+  },
+  {
+   "title": "失物協尋師. 2, 無頭怪",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "失物協尋師. 1, 藍眼阿百",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "絕叫: 日本推理四大獎、現象級小說經典復活!",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "莫斯科紳士",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "美國小說"
+  },
+  {
+   "title": "變成伯爵家的混混(2) Lout of count's family",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "韓國小說"
+  },
+  {
+   "title": "告白(下)",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "告白(中)",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "Glass heart. 3, 稀疏之日",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "Glass heart. 1: 玻璃之心",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "無法親近的千金 IV = Solitary lady",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "韓國小說"
+  },
+  {
+   "title": "不思議的傳話貓雪山莊",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "轉生公主與天才千金的魔法革命: 王宮秘話",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "妹控的戀愛課程",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "臺灣小說"
+  },
+  {
+   "title": "將門毒后(卷四)",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "將門毒后(卷三)",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "將門毒后(卷二)",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "將門毒后(卷一)",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "燈花笑. 四",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "燈花笑. 三",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "對戀愛中的少女傳達愛意, 只需三十一字就足夠!. 2",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "目擊證鬼: 神鬼當鋪. 2",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "推理小說"
+  },
+  {
+   "title": "直接證懼: 神鬼當鋪. 3",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "推理小說"
+  },
+  {
+   "title": "里斯本之夜",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "德國小說"
+  },
+  {
+   "title": "世界頂尖的暗殺者轉生為異世界貴族. 8",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "限時狩獵. 上",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "什麼鬼社團: 高中社團靈異事件簿",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "上岸",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "夏洛克+偵探學園. Logic2, 奪回被奪走的馬克白",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "雙人餐桌",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "美國小說"
+  },
+  {
+   "title": "逐夏(上)",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "帶著智慧型手機闖蕩異世界。. 31",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "霓虹星的軌跡. 下",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "霓虹星的軌跡. 中",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "熹妃傳. 第三部第六冊",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "熹妃傳. 第三部第七冊",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "變成伯爵家的混混(1) Lout of count's family",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "韓國小說"
+  },
+  {
+   "title": "只想守護溫柔的你. 1 = Saving my sweetheart",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "韓國小說"
+  },
+  {
+   "title": "只想守護溫柔的你. 3 = Saving my sweetheart",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "韓國小說"
+  },
+  {
+   "title": "我在古代開外掛",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "臺灣小說"
+  },
+  {
+   "title": "逐玉第二部. 下",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "逐玉 第一部.下",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "鬼牌. 上",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "鬼牌. 下",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "縱使星辰殞落, 妳仍在歌唱",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "灰與幻想的格林姆迦爾. 20, 於是星辰殞落, 時光流逝",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "一心求死的魔法師夏儂: 嘗試讓自己被龍吃掉",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "田中家全員轉生. 5",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "病美人續命求生路(一)",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "烏衣之華. 1",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "不起眼王女的格差婚姻生活. 1",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "特殊傳說II. 3, 恆遠之晝篇",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "臺灣小說"
+  },
+  {
+   "title": "特殊傳說II. 恆遠之晝篇(8)",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "特殊傳說II. 恆遠之晝篇(7)",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "特殊傳說II. 恆遠之晝篇. 6",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "特殊傳說. 4, 湖之鎮的對決 The unique legend",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "臺灣小說"
+  },
+  {
+   "title": "特殊傳說. 3, 闇之競賽 The unique legend",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "臺灣小說"
+  },
+  {
+   "title": "網路小說的法則. 4",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "韓國小說"
+  },
+  {
+   "title": "網路小說的法則. 5 = My life as an internet novel",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "韓國小說"
+  },
+  {
+   "title": "不及皇叔貌美(中)",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "該我上場帶飛了. 中",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "該我上場帶飛了. 下",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "咖啡館推理事件簿. 5: 願這杯鴛鴦奶茶美味",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "殺死惡女. 2",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "韓國小說"
+  },
+  {
+   "title": "黃蜂守則. 4 = The hornet's code",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "臺灣小說"
+  },
+  {
+   "title": "黃蜂守則. 3 = The hornet's code",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "臺灣小說"
+  },
+  {
+   "title": "協議冥婚, 無限延期. 4",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "大唐李靖. 卷四, 龍吟方澤",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "臺灣小說"
+  },
+  {
+   "title": "斗羅大陸. 十五: 海神唐三",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "某個繼母的童話. III = The fantasie of a stepmother",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "韓國小說"
+  },
+  {
+   "title": "重生後她改寫結局(上)",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "重生後她改寫結局(中)",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "重生後她改寫結局(下)",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "史賓諾莎診療室",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "就算是文科生，到異世界也不必感到抱歉01",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "韓國小說"
+  },
+  {
+   "title": "就算是文科生，到異世界也不必感到抱歉02",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "韓國小說"
+  },
+  {
+   "title": "就算是文科生，到異世界也不必感到抱歉03",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "韓國小說"
+  },
+  {
+   "title": "詭屋. 2",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "第一個謊最關鍵",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "美國小說"
+  },
+  {
+   "title": "夏季訪客",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "美國小說"
+  },
+  {
+   "title": "探偵小石は恋しない",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "小說"
+  },
+  {
+   "title": "江湖夜雨十年燈(一)",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "劍客",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "武俠小說"
+  },
+  {
+   "title": "轉生成女性向遊戲只有毀滅END的壞人大小姐. 13",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "成為悲劇元凶的最強異端, 最後頭目女王為了人民犧牲奉獻. 5",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "13.67",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "推理小說"
+  },
+  {
+   "title": "女將星. 卷八",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "女將星. 卷七",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "女將星. 卷五",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "Re:從零開始的異世界生活公式書Re:zeropedia. 2 = Re: life in a different world from zero",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "謀殺藝術大學院",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "美國小說"
+  },
+  {
+   "title": "義妹生活. 9",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "無法忘懷的魔女故事. 2 = The story of unforgettable witch",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "奈奈闖禍倒數五秒鐘. 2 = Five seconds left until Nana stirs up trouble",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "被夾在百合之間的我, 順勢劈腿了. 1",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "我們不可能成為戀人!絕對不行。(※似乎可行?). 2",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "我們不可能成為戀人!絕對不行。(※似乎可行?). 3",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "執手材女(上)",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "網路小說的法則. 3",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "韓國小說"
+  },
+  {
+   "title": "遊戲結束之前第二部. 3 = Before the end of the game season 2",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "三生三世步生蓮. 肆: 永生花",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "跑攻籃球. 中 = Running 5ive",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "我還沒摁住她. 2",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "我還沒摁住她. 3",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "我還沒摁住她. 1",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "我還沒摁住她. 4",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "恋とか愛とかやさしさなら",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "小說"
+  },
+  {
+   "title": "孤月渡",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "灯花笑.花时恨",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "一橋桐子(76歲)的犯罪日記",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "世界頂尖的暗殺者轉生為異世界貴族. 7",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "來自新世界(上) = From the new world",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "來自新世界(下) = From the new world",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "九尾狐餐廳1: 牽絆的奶油料理",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "韓國小說"
+  },
+  {
+   "title": "成何體統(下)",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "成何體統(中)",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "凤行舟",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "挽香月",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "極限返航",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "美國小說"
+  },
+  {
+   "title": "遊戲結束之前SP: 毀滅禁止 = Before the end of the game",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "瘟疫",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "法國小說"
+  },
+  {
+   "title": "世界頂尖的暗殺者轉生為異世界貴族(5)",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "世界頂尖的暗殺者轉生為異世界貴族(6)",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "世界頂尖的暗殺者轉生為異世界貴族(4)",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "世界頂尖的暗殺者轉生為異世界貴族(3)",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "遊戲結束之前(5): 死亡禁止 = Before the end of the game",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "世界頂尖的暗殺者轉生為異世界貴族(2)",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "世界頂尖的暗殺者轉生為異世界貴族(1)",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "接棒家族",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "祭念品",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "美國小說"
+  },
+  {
+   "title": "再死一次",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "美國小說"
+  },
+  {
+   "title": "從生命的車窗眺望",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "日本小說"
+  },
+  {
+   "title": "特殊傳說 0.5 決戰生死棋",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "都市傳說. 10, 消失的房間",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "神去なあなあ夜話",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "小說"
+  },
+  {
+   "title": "閨秀真難為(卷二)",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "閨秀真難為(卷六)",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "閨秀真難為(卷四)",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "閨秀真難為(卷一)",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "閨秀真難為(卷五)",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "閨秀真難為(卷三)",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "中國小說"
+  },
+  {
+   "title": "特殊傳說 vol.1 不存在的學園!(新版)",
+   "first_seen": "2026-12-14",
+   "new_this_week": false,
+   "category": "臺灣小說"
+  }
+ ],
+ "picks_note": "給青少年多涉獵好書的推薦：從桃園圖書館新進小說中，結合書局暢銷榜、Threads／PTT 討論與暢銷、得獎、改編證據，分六類共 27 部。每本附推薦原因、依據與桃園圖書館查詢連結；續集-only 的會註明從第 1 集借起。",
+ "picks_categories": [
+  {
+   "name": "青少年人氣系列",
+   "books": [
+    {
+     "title": "特殊傳說 vol.1 不存在的學園！（新版）",
+     "author": "護玄",
+     "tag": "台灣人氣作者",
+     "reason": "台灣輕小說代表作新版第 1 集，爆笑緊湊的奇幻校園冒險，另有 II 系列多集進館。",
+     "evidence": "博客來 2026 年度百大暢銷榜輕小說 TOP1 為特殊傳說Ⅲ vol.11。",
+     "search_title": "特殊傳說 不存在的學園"
+    },
+    {
+     "title": "魔女之旅 23、24",
+     "author": "白石定規",
+     "tag": "短篇旅行",
+     "reason": "每集獨立短篇、旅行見聞，適合課業忙時隨手讀一話。",
+     "evidence": "日本安利美特輕文藝單行本類別原創作品史上銷售 No.1。",
+     "search_title": "魔女之旅"
+    },
+    {
+     "title": "在地下城尋求邂逅是否搞錯了什麼 掌篇集 1",
+     "author": "大森藤ノ",
+     "tag": "人氣系列短篇",
+     "reason": "熱血冒險系列的短篇集，輕鬆好入門，另有阿爾戈英雄譚前後章。",
+     "evidence": "博客來 2026 年度百大輕小說榜：本傳第 20 集 TOP26、掌篇集 TOP73。",
+     "search_title": "在地下城尋求邂逅是否搞錯了什麼 掌篇集"
+    },
+    {
+     "title": "小書痴的下剋上：漢娜蘿蕾貴族院五年級生 II",
+     "author": "香月美夜",
+     "tag": "外傳新集",
+     "reason": "人氣長篇系列本傳完結後的外傳，異世界生產製造與貴族校園，另有 Fanbook(8) 一起進館。",
+     "evidence": "日本全系列熱銷突破 1200 萬冊，入選「這本輕小說真厲害」名人堂。",
+     "search_title": "小書痴的下剋上 漢娜蘿蕾貴族院五年級生"
+    }
+   ]
+  },
+  {
+   "name": "異世界・奇幻冒險",
+   "books": [
+    {
+     "title": "史詩級領地設計師 1",
+     "author": "BK_Moon",
+     "tag": "領地經營",
+     "reason": "土木工程知識經營領地，生產建設加搞笑，異世界經營入門。看板有第 1、2 集。",
+     "evidence": "改編韓漫連續四年高人氣，2025 十大現象級韓漫聲量第 7 名。",
+     "search_title": "史詩級領地設計師"
+    },
+    {
+     "title": "安逸領主的愉快領地防衛 3",
+     "author": "赤池宗",
+     "tag": "生產系領地經營",
+     "reason": "被流放的少年用生產魔術把邊境村改造成要塞都市，建設爽感足。建議從第 1 集借起。",
+     "evidence": "金石堂輕小說榜 TOP3，系列日本累積銷售突破 130 萬部，動畫化。",
+     "search_title": "安逸領主的愉快領地防衛"
+    },
+    {
+     "title": "無用聖女的異世界美食之旅 1",
+     "author": "米織",
+     "tag": "美食旅行",
+     "reason": "召喚露營車的聖女邊旅行邊做菜，輕鬆療癒。",
+     "evidence": "系列日本累計發行突破 60 萬本，動畫化決定。",
+     "search_title": "無用聖女的異世界美食之旅"
+    },
+    {
+     "title": "轉生成女性向遊戲只有毀滅END的壞人大小姐 13、14",
+     "author": "山口悟",
+     "tag": "壞人大小姐喜劇",
+     "reason": "轉生乙女遊戲反派大小姐避開毀滅結局，少女向異世界喜劇經典。建議從第 1 集借起。",
+     "evidence": "系列發行量突破 500 萬本，動畫兩季加電影版。",
+     "search_title": "轉生成女性向遊戲只有毀滅END的壞人大小姐"
+    },
+    {
+     "title": "亞爾斯蘭戰記 1 王都烈焰（典藏版）",
+     "author": "田中芳樹",
+     "tag": "史詩奇幻經典",
+     "reason": "少年王子復國的史詩奇幻，群像與戰略都精彩，全 16 卷已完結，典藏版第 1 集可入坑。",
+     "evidence": "系列累計發行 635 萬冊，《銀河英雄傳說》作者代表作，荒川弘漫畫版與動畫化。",
+     "search_title": "亞爾斯蘭戰記 王都烈焰"
+    },
+    {
+     "title": "86-不存在的戰區 14",
+     "author": "安里朝都",
+     "tag": "得獎輕小說",
+     "reason": "少年少女駕駛機甲的戰爭劇，情感與主題都深刻。建議從第 1 集借起。提醒：戰爭題材較沉重。",
+     "evidence": "電擊小說大賞大賞，系列累積銷售突破 200 萬冊。",
+     "search_title": "86 不存在的戰區"
+    }
+   ]
+  },
+  {
+   "name": "校園・青春故事",
+   "books": [
+    {
+     "title": "敗北女角太多了！8.5",
+     "author": "雨森焚火",
+     "tag": "校園戀愛喜劇",
+     "reason": "失戀女角們的青春群像，笑中帶酸，青少年校園故事代表作。建議從第 1 集借起。",
+     "evidence": "《這本輕小說真厲害！》2025 年版文庫類與綜合類第 1 名。",
+     "search_title": "敗北女角太多了"
+    },
+    {
+     "title": "義妹生活 9",
+     "author": "三河ごーすと",
+     "tag": "細膩戀愛生活",
+     "reason": "同學變兄妹的細膩日常，節奏慢但情感真實。建議從第 1 集借起。",
+     "evidence": "日本累積銷售突破 120 萬冊，動畫化廣受好評。",
+     "search_title": "義妹生活"
+    },
+    {
+     "title": "古書食堂再出發：在神保町重逢吧！",
+     "author": "原田比香",
+     "tag": "書店與美食",
+     "reason": "古書店加美食的溫暖故事，跨世代女性一起經營書店，輕鬆好讀。建議先借《古書食堂》第一集。",
+     "evidence": "前作銷量突破 15 萬冊，作者代表作《三千圓的用法》為日本暢銷文庫三冠王。",
+     "search_title": "古書食堂再出發"
+    }
+   ]
+  },
+  {
+   "name": "古裝・穿越重生",
+   "books": [
+    {
+     "title": "將門毒后（卷一）",
+     "author": "千山茶客",
+     "tag": "重生復仇",
+     "reason": "重生宅鬥復仇、男強女強，古言爽文代表作。看板有卷一到卷四。",
+     "evidence": "千山茶客代表作，Threads 言情推薦串常被推。",
+     "search_title": "將門毒后"
+    },
+    {
+     "title": "女將星（卷五～八）",
+     "author": "千山茶客",
+     "tag": "女將軍重生",
+     "reason": "女扮男裝從大頭兵建功，戰鬥與感情線都強。建議從卷一借起。",
+     "evidence": "古裝劇《錦月如歌》原作，Threads 古言推薦常客。",
+     "search_title": "女將星"
+    },
+    {
+     "title": "燈花笑（三～六）",
+     "author": "千山茶客",
+     "tag": "醫女復仇",
+     "reason": "學醫歸鄉為家人討公道，千山茶客較新的作品。建議從第一部借起。",
+     "evidence": "Threads「最好看言情小說」討論串被推：燈花笑、女將星、將門毒后都很好看。",
+     "search_title": "燈花笑"
+    },
+    {
+     "title": "逐玉（第一部下、第二部下）",
+     "author": "團子來襲",
+     "tag": "先婚後愛",
+     "reason": "殺豬少女與落難侯爺假婚後愛，女主成長成女將軍。建議從第一部上借起。",
+     "evidence": "同名陸劇 2026 現象級爆款，原著網路積分近 36 億。",
+     "search_title": "逐玉 團子來襲"
+    }
+   ]
+  },
+  {
+   "name": "推理・鬥智生存",
+   "books": [
+    {
+     "title": "13.67",
+     "author": "陳浩基",
+     "tag": "推理名作",
+     "reason": "本格推理加社會派，六篇逆時序串起香港變遷，一本完結。",
+     "evidence": "台北國際書展大獎，日本推理榜海外篇第 1 名，售出 12 國版權。",
+     "search_title": "13.67 陳浩基"
+    },
+    {
+     "title": "冰菓",
+     "author": "米澤穗信",
+     "tag": "校園日常推理",
+     "reason": "高中古籍研究社的日常謎團，青春推理入門首選。",
+     "evidence": "古籍研究社系列第一作，改編動畫漫畫累銷 290 萬冊。",
+     "search_title": "冰菓 米澤穗信"
+    },
+    {
+     "title": "咖啡館推理事件簿 3、5",
+     "author": "岡崎琢磨",
+     "tag": "日常推理",
+     "reason": "京都咖啡館少女咖啡師解謎，輕鬆好讀。建議從第 1 集借起。",
+     "evidence": "系列熱銷突破 250 萬冊，京都本大賞文學獎。",
+     "search_title": "咖啡館推理事件簿"
+    },
+    {
+     "title": "十日終焉 III、IV",
+     "author": "殺蟲隊隊員",
+     "tag": "無限流智鬥",
+     "reason": "規則智鬥加生存輪迴，近年現象級網路小說。建議從第 1 集借起。提醒：全長約 320 萬字，後段評價較分歧。",
+     "evidence": "番茄小說無限流 TOP1，累積逾 1 億讀者閱讀、評分 9.9。",
+     "search_title": "十日終焉"
+    }
+   ]
+  },
+  {
+   "name": "世界暢銷・經典好書",
+   "books": [
+    {
+     "title": "極限返航",
+     "author": "安迪．威爾",
+     "tag": "暢銷科幻",
+     "reason": "《火星任務》作者，情節快又幽默，單冊完結，擴展到歐美暢銷科幻。",
+     "evidence": "Goodreads 年度最佳科幻，讀者評價逾 19 萬筆，已改編電影。",
+     "search_title": "極限返航"
+    },
+    {
+     "title": "飢餓遊戲前傳：黎明收割",
+     "author": "蘇珊．柯林斯",
+     "tag": "暢銷系列新作",
+     "reason": "飢餓遊戲前傳，單本可讀，本週新進。",
+     "evidence": "英文版首週銷量逾 150 萬冊，系列累計逾 1 億冊。",
+     "search_title": "飢餓遊戲前傳 黎明收割"
+    },
+    {
+     "title": "美麗新世界",
+     "author": "阿道斯・赫胥黎",
+     "tag": "反烏托邦經典",
+     "reason": "高中適合讀的經典，思考科技、快樂與自由。",
+     "evidence": "20 世紀最佳百大小說，BBC 大閱讀 Top100。",
+     "search_title": "美麗新世界 赫胥黎"
+    },
+    {
+     "title": "莫斯科紳士",
+     "author": "亞莫爾．托歐斯",
+     "tag": "暢銷文學",
+     "reason": "被軟禁在豪華飯店的貴族活出優雅一生，幽默好讀，一本完結。",
+     "evidence": "銷售破 300 萬冊，紐約時報暢銷榜近一年，歐巴馬、比爾蓋茲選書。",
+     "search_title": "莫斯科紳士"
+    },
+    {
+     "title": "接棒家族",
+     "author": "瀨尾麻衣子",
+     "tag": "得獎暢銷文學",
+     "reason": "溫暖家庭故事，一本完結，擴展到日本文學暢銷作者。",
+     "evidence": "2019 本屋大賞冠軍，日本文學書銷售榜冠軍。",
+     "search_title": "接棒家族"
+    },
+    {
+     "title": "一袋彈珠",
+     "author": "約瑟夫・喬福",
+     "tag": "真實故事",
+     "reason": "二戰時兩個猶太男孩逃離納粹佔領的巴黎，兄弟情與勇氣，青少年適讀。",
+     "evidence": "自傳小說譯成 18 種語言，兩度改編電影，建議閱讀年齡 13 歲以上。",
+     "search_title": "一袋彈珠 喬福"
+    }
+   ]
+  }
+ ]
+}
