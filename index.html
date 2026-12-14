@@ -73,6 +73,7 @@
   .pickchip{border:1px solid var(--border);background:var(--card);color:var(--text);border-radius:999px;padding:6px 14px;font-size:14px;cursor:pointer}
   .pickchip.on{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);font-weight:700}
   .pickcat{font-size:17px;font-weight:800;margin:20px 0 10px}
+  .copytitle{margin-left:8px;background:transparent;color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:5px 12px;font-size:13px;cursor:pointer}
   .liblink{display:inline-block;margin-top:8px;background:var(--accent);color:var(--accent-ink);
     border-radius:999px;padding:5px 14px;font-size:13px;font-weight:700;text-decoration:none}
   footer{margin-top:36px;font-size:12.5px;color:var(--muted);line-height:1.7}
@@ -244,6 +245,12 @@ function render(){
       const b = e.target.closest(".pickchip"); if (b) show(+b.dataset.i);
     });
     show(0);
+    body.addEventListener("click", async e => {
+      const b = e.target.closest(".copytitle"); if (!b) return;
+      try { await navigator.clipboard.writeText(b.dataset.t); b.textContent = "已複製"; }
+      catch { b.textContent = b.dataset.t; }
+      setTimeout(()=>b.textContent="複製書名", 1500);
+    });
   } else {
     document.getElementById("picks").innerHTML = (DATA.picks || []).map(pickCard).join("");
   }
