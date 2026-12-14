@@ -3,46 +3,46 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>桃園圖書館每月新書精選-AI篩選後分類</title>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;700;900&family=Noto+Sans+TC:wght@400;500;700;900&display=swap');
-:root{--bg:#f7f3ec;--paper:#fffdf7;--ink:#22202a;--muted:#7a7486;--line:#e7dfd2;--accent:#d6455a;--accent2:#3e5c9a;--gold:#c9932b;--shadow:0 1px 2px rgba(34,32,42,.05),0 12px 32px rgba(34,32,42,.08)}
-@media(prefers-color-scheme:dark){:root{--bg:#16141d;--paper:#211e2c;--ink:#f2eee6;--muted:#a79fb5;--line:#37324a;--accent:#ff7a90;--accent2:#8fb0e8;--gold:#e0b45c;--shadow:0 1px 2px rgba(0,0,0,.35),0 12px 32px rgba(0,0,0,.4)}}
+@import url('https://fonts.googleapis.com/css2?family=Kaisei+Decol:wght@700&family=Noto+Sans+TC:wght@400;500;700;900&family=Zen+Maru+Gothic:wght@700;900&display=swap');
+:root{--bg:#fdf6f3;--paper:#fffdfb;--ink:#3a2b33;--muted:#9a8492;--line:#f3d9e2;--accent:#e75480;--accent2:#b5658f;--gold:#d9a441;--shadow:0 2px 6px rgba(231,84,128,.07),0 14px 34px rgba(231,84,128,.10)}
+@media(prefers-color-scheme:dark){:root{--bg:#241a20;--paper:#32242d;--ink:#f7eaf0;--muted:#c2a3b4;--line:#4d3542;--accent:#ff8fb3;--accent2:#e0a3c2;--gold:#e8bc6a;--shadow:0 2px 6px rgba(0,0,0,.3),0 14px 34px rgba(0,0,0,.4)}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans TC",-apple-system,"PingFang TC",sans-serif;line-height:1.65}
+body{margin:0;color:var(--ink);font-family:"Noto Sans TC",-apple-system,"PingFang TC",sans-serif;line-height:1.65;background-color:var(--bg);background-image:radial-gradient(var(--line) 1.1px,transparent 1.2px);background-size:14px 14px}
 .wrap{max-width:1040px;margin:0 auto;padding:0 20px 56px}
-header{padding:64px 28px 44px;margin:24px 0 8px;border-radius:24px;text-align:left;position:relative;overflow:hidden;color:#fff;background:linear-gradient(180deg,#1b2a52 0%,#2e4a7d 38%,#6f9fc7 72%,#cfe3f2 100%);box-shadow:0 20px 48px rgba(27,42,82,.35)}
-header::after{content:"";position:absolute;inset:0;background:radial-gradient(2px 2px at 12% 22%,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 28% 12%,#fff 50%,transparent 51%),radial-gradient(2px 2px at 46% 30%,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 63% 16%,#fff 50%,transparent 51%),radial-gradient(2px 2px at 78% 26%,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 90% 14%,#fff 50%,transparent 51%),radial-gradient(ellipse 60% 22% at 78% 88%,rgba(255,255,255,.85),transparent 70%),radial-gradient(ellipse 50% 18% at 22% 96%,rgba(255,255,255,.75),transparent 70%);pointer-events:none}
+header{padding:52px 28px 40px;margin:24px 0 8px;border-radius:26px;text-align:center;position:relative;overflow:hidden;background:var(--paper);border:2px solid var(--line);box-shadow:var(--shadow)}
+header::before{content:"♡ ✦ ♡";position:absolute;top:16px;left:0;right:0;color:var(--accent);letter-spacing:.6em;font-size:15px;opacity:.8}
+header::after{content:"";position:absolute;left:-40px;right:-40px;bottom:-70px;height:110px;background:radial-gradient(ellipse at center,rgba(231,84,128,.16),transparent 70%)}
 header>*{position:relative;z-index:1}
-header::before{content:"☾";position:absolute;right:30px;top:34px;font-size:40px;color:#ffe9a8;z-index:1;text-shadow:0 0 24px rgba(255,233,168,.9)}
-.kicker{font-size:13px;letter-spacing:.35em;color:#ffd9a0;font-weight:900;margin-bottom:12px}
-h1{color:#fff;text-shadow:0 2px 18px rgba(27,42,82,.45);margin:0;font-family:"Noto Serif TC",serif;font-weight:900;font-size:clamp(28px,5vw,44px);line-height:1.25;letter-spacing:.02em}
-.sub{color:rgba(255,255,255,.88);font-size:15px;margin-top:14px}
-.pickchips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 6px;position:sticky;top:0;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);padding:12px 0;z-index:5}
-.pickchip{border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;padding:7px 16px;font-size:14px;cursor:pointer;font-family:inherit;font-weight:700;transition:all .18s}
+.kicker{font-size:13px;letter-spacing:.4em;color:var(--accent);font-weight:900;margin:14px 0 12px}
+h1{margin:0;font-family:"Kaisei Decol","Zen Maru Gothic",serif;font-weight:700;font-size:clamp(28px,5vw,44px);line-height:1.3}
+.sub{color:var(--muted);font-size:15px;margin-top:14px}
+.pickchips{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 6px;position:sticky;top:0;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);padding:12px 0;z-index:5;justify-content:center}
+.pickchip{border:2px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;padding:7px 17px;font-size:14px;cursor:pointer;font-family:"Zen Maru Gothic",inherit;font-weight:700;transition:all .18s}
 .pickchip:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-1px)}
-.pickchip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.pickcat{font-family:"Noto Serif TC",serif;font-size:24px;font-weight:900;margin:34px 0 16px;display:flex;align-items:baseline;gap:10px}
-.pickcat::after{content:"";flex:1;border-top:1px solid var(--line)}
+.pickchip.on{background:var(--accent);color:#fff;border-color:var(--accent);box-shadow:0 6px 16px rgba(231,84,128,.35)}
+.pickcat{font-family:"Zen Maru Gothic",sans-serif;font-size:23px;font-weight:900;margin:36px 0 16px;display:flex;align-items:center;gap:12px}
+.pickcat::before{content:"✿";color:var(--accent)}
+.pickcat::after{content:"";flex:1;border-top:2px dotted var(--line)}
 .picks{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
-.pick{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:20px 20px 18px 24px;box-shadow:var(--shadow);position:relative;overflow:hidden;transition:transform .18s,box-shadow .18s}
-.pick::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:linear-gradient(180deg,var(--accent),var(--gold))}
-.pick:hover{transform:translateY(-3px)}
-.rank{font-family:"Noto Serif TC",serif;font-size:15px;color:var(--gold);font-weight:900;letter-spacing:.15em}
-.newbadge{display:inline-block;background:var(--gold);color:#fff;border-radius:4px;padding:1px 9px;font-size:12px;font-weight:900;margin-left:8px;vertical-align:2px}
-.score{float:right;font-family:"Noto Serif TC",serif;font-weight:900;font-size:26px;color:var(--accent);line-height:1}
-.score small{font-size:12px;color:var(--muted);font-weight:700}
-.pt{font-family:"Noto Serif TC",serif;font-size:19px;font-weight:900;line-height:1.45;margin-top:8px;clear:both}
+.pick{background:var(--paper);border:2px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow);position:relative;transition:transform .18s}
+.pick:hover{transform:translateY(-3px) rotate(-.25deg)}
+.rank{font-family:"Zen Maru Gothic",sans-serif;font-size:14px;color:var(--accent);font-weight:900;letter-spacing:.12em}
+.newbadge{display:inline-block;background:var(--gold);color:#fff;border-radius:999px;padding:1px 11px;font-size:12px;font-weight:900;margin-left:8px;vertical-align:2px}
+.score{float:right;font-family:"Zen Maru Gothic",sans-serif;font-weight:900;font-size:27px;color:var(--accent);line-height:1}
+.score small{font-size:12px;color:var(--muted)}
+.pt{font-family:"Kaisei Decol",serif;font-size:19px;font-weight:700;line-height:1.5;margin-top:8px;clear:both}
 .pa{color:var(--muted);font-size:13.5px;margin-top:2px}
-.ptag{display:inline-block;border:1px solid var(--line);color:var(--accent2);border-radius:999px;padding:1px 11px;font-size:12px;font-weight:700;margin:10px 0 2px}
-.pick p{margin:8px 0;font-size:14.5px}
+.ptag{display:inline-block;position:relative;background:color-mix(in srgb,var(--accent) 12%,var(--paper));color:var(--accent);border-radius:12px;padding:2px 13px;font-size:12.5px;font-weight:900;margin:11px 0 2px}
+.ptag::after{content:"";position:absolute;left:16px;bottom:-5px;border:5px solid transparent;border-top-color:color-mix(in srgb,var(--accent) 12%,var(--paper));border-bottom:0}
+.pick p{margin:9px 0;font-size:14.5px}
 .pick .ev{color:var(--muted);font-size:13px;border-top:1px dashed var(--line);padding-top:8px}
-.liblink{display:inline-block;margin-top:10px;background:var(--accent);color:#fff;border-radius:8px;padding:7px 16px;font-size:13.5px;font-weight:900;text-decoration:none}
-.liblink:hover{filter:brightness(1.08)}
-.copytitle{margin-left:8px;background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:7px 13px;font-size:13.5px;cursor:pointer;font-family:inherit;font-weight:700}
-.criteria{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin-top:44px}
-.criteria h2{font-family:"Noto Serif TC",serif;margin:0 0 10px;font-size:19px}
+.liblink{display:inline-block;margin-top:10px;background:var(--accent);color:#fff;border-radius:999px;padding:7px 18px;font-size:13.5px;font-weight:900;text-decoration:none;box-shadow:0 6px 14px rgba(231,84,128,.3)}
+.copytitle{margin-left:8px;background:transparent;color:var(--ink);border:2px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13.5px;cursor:pointer;font-family:inherit;font-weight:700}
+.criteria{background:var(--paper);border:2px dashed var(--line);border-radius:20px;padding:20px 22px;margin-top:44px}
+.criteria h2{font-family:"Zen Maru Gothic",sans-serif;margin:0 0 10px;font-size:19px}
 .criteria ul{margin:0;padding-left:20px}.criteria li{margin:6px 0;font-size:14.5px}
-footer{margin-top:36px;font-size:13px;color:var(--muted);line-height:1.8}footer a{color:var(--accent);text-decoration:none}
-@media(max-width:560px){.picks{grid-template-columns:1fr}header{padding-top:36px}}
+footer{margin-top:36px;font-size:13px;color:var(--muted);line-height:1.8;text-align:center}footer a{color:var(--accent);text-decoration:none}
+@media(max-width:560px){.picks{grid-template-columns:1fr}header{padding:44px 18px 34px}}
 </style></head><body><div class="wrap">
 <header><div class="kicker">桃園市立圖書館 · 新書通報</div><h1>桃園圖書館每月新書精選-AI篩選後分類</h1><div class="sub" id="sub">載入中…</div></header>
 <div class="pickchips" id="pickChips"></div><div id="pickBody"></div>
