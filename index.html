@@ -48,9 +48,9 @@ footer{margin-top:36px;font-size:12.5px;color:var(--muted);line-height:1.7;text-
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 fetch("data.json?t="+Date.now()).then(r=>r.json()).then(DATA=>{
  const cats=DATA.picks_categories||[], total=cats.reduce((n,c)=>n+c.books.length,0);
- document.getElementById("sub").textContent=`給青少年多涉獵好書 · 通過篩選 ${total} 部 · 本週新書有標示 · 更新 ${DATA.updated||""}`;
+ document.getElementById("sub").textContent=`給青少年多涉獵好書 · 通過篩選 ${total} 部 · 每本標示哪一週新進 · 更新 ${DATA.updated||""}`;
  const libUrl=q=>"https://webpac.typl.gov.tw/search?searchField=FullText&searchInput="+encodeURIComponent(q);
- const card=p=>'<div class="pick">'+(p.weekly_new?'<span class="newbadge">本週新書</span> ':'')+'<span class="score">★ '+(p.score??'')+' 分</span><div class="pt">'+esc(p.title)+'</div><div class="pa">'+esc(p.author||"")+'</div><span class="ptag">'+esc(p.tag||"")+'</span><p>'+esc(p.reason||"")+'</p><p class="ev">評分：'+esc(p.score_detail||"")+'</p><p class="ev">依據：'+esc(p.evidence||"")+'</p><a class="liblink" target="_blank" rel="noopener" href="'+libUrl(p.search_title||p.title)+'">桃園圖書館查這本</a><button class="copytitle" data-t="'+esc(p.search_title||p.title)+'">複製書名</button></div>';
+ const card=p=>'<div class="pick">'+(p.first_seen?'<span class="newbadge">'+esc(p.first_seen)+' 那週新進</span> ':'')+'<span class="score">★ '+(p.score??'')+' 分</span><div class="pt">'+esc(p.title)+'</div><div class="pa">'+esc(p.author||"")+'</div><span class="ptag">'+esc(p.tag||"")+'</span><p>'+esc(p.reason||"")+'</p><p class="ev">評分：'+esc(p.score_detail||"")+'</p><p class="ev">依據：'+esc(p.evidence||"")+'</p><a class="liblink" target="_blank" rel="noopener" href="'+libUrl(p.search_title||p.title)+'">桃園圖書館查這本</a><button class="copytitle" data-t="'+esc(p.search_title||p.title)+'">複製書名</button></div>';
  const chips=document.getElementById("pickChips"),body=document.getElementById("pickBody");
  const show=i=>{chips.querySelectorAll(".pickchip").forEach((el,j)=>el.classList.toggle("on",j===i));
   body.innerHTML=(i<0?[{name:'全部（依分數排序）',books:cats.flatMap(c=>c.books).slice().sort((a,b)=>(b.score||0)-(a.score||0))}]:[cats[i]]).map(c=>'<h3 class="pickcat">'+esc(c.name)+'（'+c.books.length+' 部）</h3><div class="picks">'+c.books.map(card).join("")+'</div>').join("");};
