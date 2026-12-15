@@ -3,48 +3,51 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>桃園圖書館每月新書精選-AI篩選後分類</title>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700;900&family=Noto+Sans+TC:wght@400;500;700;900&display=swap');
-:root{--bg:#fbfaf7;--paper:#ffffff;--ink:#1c1a17;--muted:#6f6a61;--line:#e8e2d6;--accent:#c2402e;--accent2:#274c77;--gold:#b98a2f;--shadow:0 1px 2px rgba(28,26,23,.05),0 16px 40px rgba(28,26,23,.07)}
-@media(prefers-color-scheme:dark){:root{--bg:#141311;--paper:#1e1c19;--ink:#f3efe7;--muted:#a89f92;--line:#33302a;--accent:#ff8a75;--accent2:#9dbfe0;--gold:#d9ae5f;--shadow:0 1px 2px rgba(0,0,0,.35),0 16px 40px rgba(0,0,0,.4)}}
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700;900&family=Noto+Sans+TC:wght@400;500;700;900&family=Zen+Maru+Gothic:wght@700;900&display=swap');
+:root{--bg:#f7f1e3;--paper:#fffdf6;--ink:#4a3a2a;--muted:#8a7a63;--line:#e3d5ba;--green:#a8c69f;--blue:#a9c6de;--brown:#d9b48f;--pink:#f2c4b5;--accent:#b85c38;--gold:#c49a3f;--shadow:0 2px 0 rgba(74,58,42,.12),0 14px 34px rgba(122,95,60,.14)}
+@media(prefers-color-scheme:dark){:root{--bg:#2a241c;--paper:#362e24;--ink:#f2e8d5;--muted:#c2b096;--line:#55483a;--green:#5f7d57;--blue:#54708c;--brown:#8a6a48;--pink:#9c6a58;--accent:#f0a37e;--gold:#e0bc6a;--shadow:0 2px 0 rgba(0,0,0,.3),0 14px 34px rgba(0,0,0,.4)}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans TC",-apple-system,"PingFang TC",sans-serif;line-height:1.65}
 .wrap{max-width:1080px;margin:0 auto;padding:0 24px 64px}
 @keyframes enter{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-header{padding:72px 0 40px;border-bottom:1px solid var(--line);animation:enter .7s ease both}
-.kicker{font-size:13px;letter-spacing:.32em;color:var(--accent);font-weight:900;margin-bottom:16px}
-h1{margin:0;font-family:"Noto Serif TC",serif;font-weight:900;font-size:clamp(34px,6vw,58px);line-height:1.22;letter-spacing:.01em;max-width:16em}
-.sub{color:var(--muted);font-size:16px;margin-top:18px;max-width:42em}
-.pickchips{display:flex;flex-wrap:wrap;gap:8px;margin:0;position:sticky;top:0;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);padding:16px 0;z-index:5;border-bottom:1px solid var(--line)}
-.pickchip{border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;padding:8px 18px;font-size:14.5px;cursor:pointer;font-family:inherit;font-weight:700;transition:transform .15s,border-color .15s,color .15s}
-.pickchip:hover{border-color:var(--ink);transform:translateY(-2px)}
-.pickchip:active{transform:translateY(0)}
-.pickchip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.pickcat{font-family:"Noto Serif TC",serif;font-size:27px;font-weight:900;margin:44px 0 20px;display:flex;align-items:baseline;gap:14px}
-.pickcat::after{content:"";flex:1;border-top:1px solid var(--line)}
+header{padding:36px 0 8px;animation:enter .7s ease both}
+.heroimg{width:100%;border-radius:22px;border:2px solid var(--line);box-shadow:var(--shadow);display:block}
+.kicker{font-size:13px;letter-spacing:.3em;color:var(--accent);font-weight:900;margin:26px 0 10px}
+h1{margin:0;font-family:"Noto Serif TC",serif;font-weight:900;font-size:clamp(30px,5.4vw,50px);line-height:1.28}
+.sub{color:var(--muted);font-size:16px;margin-top:14px;max-width:44em}
+.pickchips{display:flex;flex-wrap:wrap;gap:9px;margin:18px 0 0;position:sticky;top:0;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);padding:14px 0;z-index:5}
+.pickchip{border:2px solid var(--ink);background:var(--paper);color:var(--ink);border-radius:999px;padding:8px 19px;font-size:15px;cursor:pointer;font-family:"Zen Maru Gothic","Noto Sans TC",sans-serif;font-weight:900;box-shadow:0 2px 0 rgba(74,58,42,.35);transition:transform .15s,box-shadow .15s}
+.pickchip:nth-child(4n+1){background:var(--green)} .pickchip:nth-child(4n+2){background:var(--blue)}
+.pickchip:nth-child(4n+3){background:var(--brown)} .pickchip:nth-child(4n+4){background:var(--pink)}
+.pickchip:hover{transform:translateY(-2px)} .pickchip:active{transform:translateY(1px);box-shadow:0 0 0}
+.pickchip.on{outline:3px solid var(--accent);outline-offset:2px}
+.pickcat{font-family:"Zen Maru Gothic","Noto Sans TC",sans-serif;font-size:26px;font-weight:900;margin:42px 0 20px;display:flex;align-items:center;gap:14px}
+.pickcat::after{content:"";flex:1;border-top:2px dashed var(--line)}
 .picks{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
-.pick{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:var(--shadow);transition:transform .18s}
+.pick{background:var(--paper);border:2px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--shadow);transition:transform .18s}
 .pick:hover{transform:translateY(-2px)}
-.rank{font-size:13px;color:var(--gold);font-weight:900;letter-spacing:.18em}
-.newbadge{display:inline-block;background:var(--gold);color:#fff;border-radius:4px;padding:1px 9px;font-size:12px;font-weight:900;margin-left:9px;vertical-align:2px}
+.rank{font-size:13px;color:var(--gold);font-weight:900;letter-spacing:.16em}
+.newbadge{display:inline-block;background:var(--gold);color:#fff;border-radius:999px;padding:1px 10px;font-size:12px;font-weight:900;margin-left:9px;vertical-align:2px}
 .score{float:right;font-family:"Noto Serif TC",serif;font-weight:900;font-size:30px;color:var(--accent);line-height:1}
 .score small{font-size:12px;color:var(--muted)}
 .pt{font-family:"Noto Serif TC",serif;font-size:20px;font-weight:900;line-height:1.45;margin-top:10px;clear:both}
 .pa{color:var(--muted);font-size:14px;margin-top:3px}
-.ptag{display:inline-block;color:var(--accent2);font-size:13px;font-weight:900;margin:12px 0 2px;letter-spacing:.06em}
+.ptag{display:inline-block;background:var(--green);color:var(--ink);border-radius:999px;padding:2px 12px;font-size:13px;font-weight:900;margin:12px 0 2px}
 .pick p{margin:9px 0;font-size:15px}
-.pick .ev{color:var(--muted);font-size:13.5px;border-top:1px solid var(--line);padding-top:9px}
-.liblink{display:inline-block;margin-top:12px;background:var(--ink);color:var(--bg);border-radius:10px;padding:9px 18px;font-size:14px;font-weight:900;text-decoration:none;transition:transform .15s}
+.pick .ev{color:var(--muted);font-size:13.5px;border-top:1px dashed var(--line);padding-top:9px}
+.liblink{display:inline-block;margin-top:12px;background:var(--blue);color:var(--ink);border:2px solid var(--ink);border-radius:999px;padding:8px 18px;font-size:14px;font-weight:900;text-decoration:none;box-shadow:0 2px 0 rgba(74,58,42,.35);transition:transform .15s}
 .liblink:hover{transform:translateY(-2px)}
-.copytitle{margin-left:8px;background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:8px 15px;font-size:14px;cursor:pointer;font-family:inherit;font-weight:700;transition:transform .15s}
+.copytitle{margin-left:8px;background:var(--paper);color:var(--ink);border:2px solid var(--ink);border-radius:999px;padding:7px 15px;font-size:14px;cursor:pointer;font-family:inherit;font-weight:700;box-shadow:0 2px 0 rgba(74,58,42,.35);transition:transform .15s}
 .copytitle:hover{transform:translateY(-2px)}
-.criteria{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:24px;margin-top:52px}
+.criteria{background:var(--paper);border:2px solid var(--line);border-radius:18px;padding:24px;margin-top:52px}
 .criteria h2{font-family:"Noto Serif TC",serif;margin:0 0 12px;font-size:21px}
 .criteria ul{margin:0;padding-left:20px}.criteria li{margin:7px 0;font-size:15px}
-footer{margin-top:40px;font-size:13.5px;color:var(--muted);line-height:1.85}footer a{color:var(--accent);text-decoration:none}
-@media(max-width:560px){.picks{grid-template-columns:1fr}.wrap{padding:0 16px 48px}header{padding:48px 0 32px}}
+.footerimg{width:100%;border-radius:22px;border:2px solid var(--line);box-shadow:var(--shadow);display:block;margin-top:36px}
+footer{margin-top:26px;font-size:13.5px;color:var(--muted);line-height:1.85}footer a{color:var(--accent);text-decoration:none}
+@media(max-width:560px){.picks{grid-template-columns:1fr}.wrap{padding:0 16px 48px}header{padding:22px 0 4px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style></head><body><div class="wrap">
-<header><div class="kicker">桃園市立圖書館 · 新書通報</div><h1>桃園圖書館每月新書精選-AI篩選後分類</h1><div class="sub" id="sub">載入中…</div></header>
+<header><img class="heroimg" src="assets/hero.webp" alt="柴犬和灰色虎斑貓在圖書館一起看書"><div class="kicker">桃園市立圖書館 · 新書通報</div><h1>桃園圖書館每月新書精選-AI篩選後分類</h1><div class="sub" id="sub">載入中…</div></header>
 <div class="pickchips" id="pickChips"></div><div id="pickBody"></div>
 <section class="criteria"><h2>篩選標準</h2><ul>
 <li><b>只留通過篩選的書</b>：桃園圖書館新進小說逐本詳細查，沒達到標準的直接刪除，不出現在這裡。</li>
@@ -55,7 +58,7 @@ footer{margin-top:40px;font-size:13.5px;color:var(--muted);line-height:1.85}foot
 <li><b>查無證據不硬推</b>：查不到銷量、改編、得獎或討論證據的，不編造，直接刪除。</li>
 <li><b>評分排序</b>：總分 100＝證據 45（名作者只看代表作銷量；銷量、榜單、得獎；改編不算）＋擴展視野 20＋口碑討論 20＋輕鬆好讀 15。輕鬆愉快好閱讀的往上、沉重的往下，真的太沉重的直接刪除。分數高排前面，每本顯示分數明細。</li><li>每本附推薦原因、依據與桃園圖書館查詢連結；每月更新新進書，逐本徹查。</li>
 </ul></section>
-<footer>資料來源：<a href="https://webpac.typl.gov.tw/newArrivals" target="_blank" rel="noopener">桃園市立圖書館新書通報</a>，每月更新。證據來源：博客來、金石堂、誠品、Readmoo 暢銷榜，出版社與書店頁面，PTT、Threads 討論，維基百科。</footer>
+<img class="footerimg" src="assets/footer.webp" alt="柴犬和灰色虎斑貓下午茶閱讀"><footer>資料來源：<a href="https://webpac.typl.gov.tw/newArrivals" target="_blank" rel="noopener">桃園市立圖書館新書通報</a>，每月更新。證據來源：博客來、金石堂、誠品、Readmoo 暢銷榜，出版社與書店頁面，PTT、Threads 討論，維基百科。</footer>
 </div><script>
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 fetch("data.json?t="+Date.now()).then(r=>r.json()).then(DATA=>{
