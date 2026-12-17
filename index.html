@@ -14,7 +14,8 @@ header{padding:36px 0 8px;animation:enter .7s ease both}
 .heroimg{width:100%;border-radius:22px;border:2px solid var(--line);box-shadow:var(--shadow);display:block}
 .kicker{font-size:13px;letter-spacing:.3em;color:var(--accent);font-weight:900;margin:26px 0 10px}
 h1{margin:0;font-family:"Noto Serif TC",serif;font-weight:900;font-size:clamp(30px,5.4vw,50px);line-height:1.28}
-.sub{color:var(--muted);font-size:16px;margin-top:14px;max-width:44em}
+.purpose{font-size:clamp(19px,3.2vw,24px);font-weight:900;line-height:1.5;margin:16px 0 0;color:var(--ink);border-left:5px solid var(--accent);padding-left:14px}
+.sub{color:var(--muted);font-size:16px;margin-top:12px;max-width:44em}
 .pickchips{display:flex;flex-wrap:wrap;gap:9px;margin:18px 0 0;position:sticky;top:0;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);padding:14px 0;z-index:5}
 .pickchip{border:2px solid var(--ink);background:var(--paper);color:var(--ink);border-radius:999px;padding:8px 19px;font-size:15px;cursor:pointer;font-family:"Zen Maru Gothic","Noto Sans TC",sans-serif;font-weight:900;box-shadow:0 2px 0 rgba(74,58,42,.35);transition:transform .15s,box-shadow .15s}
 .pickchip:nth-child(4n+1){background:var(--green)} .pickchip:nth-child(4n+2){background:var(--blue)}
@@ -47,7 +48,7 @@ footer{margin-top:26px;font-size:13.5px;color:var(--muted);line-height:1.85}foot
 @media(max-width:560px){.picks{grid-template-columns:1fr}.wrap{padding:0 16px 48px}header{padding:22px 0 4px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style></head><body><div class="wrap">
-<header><img class="heroimg" src="assets/hero.webp" alt="柴犬和灰色虎斑貓在圖書館一起看書"><div class="kicker">桃園市立圖書館 · 新書通報</div><h1>桃園圖書館每月新書精選-AI篩選後分類</h1><div class="sub" id="sub">載入中…</div></header>
+<header><img class="heroimg" src="assets/hero.webp" alt="柴犬和灰色虎斑貓在圖書館一起看書"><div class="kicker">桃園市立圖書館 · 新書通報</div><h1>桃園圖書館每月新書精選-AI篩選後分類</h1><p class="purpose">從桃園圖書館每月新書中，快速找到自己感興趣的書。</p><div class="sub" id="sub">載入中…</div></header>
 <div class="pickchips" id="pickChips"></div><div id="pickBody"></div>
 <section class="criteria"><h2>篩選標準</h2><ul>
 <li><b>只留通過篩選的書</b>：桃園圖書館新進小說逐本詳細查，沒達到標準的直接刪除，不出現在這裡。</li>
